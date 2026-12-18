@@ -170,7 +170,9 @@ for i, l in enumerate(lanterns):
     key(l, 'scale', f(13.0 + i*0.05), (2.0, 2.0, 2.0)); key(l, 'scale', f(13.0 + i*0.05)+1, (0.0001, 0.0001, 0.0001))
 sc.frame_start, sc.frame_end = 1, f(22.2)
 
-if MODE == 'stills':
+if MODE == 'time':
+    sc.frame_set(f(10.4)); sc.render.filepath = os.path.join(OUT, 'time.png'); bpy.ops.render.render(write_still=True)
+elif MODE == 'stills':
     mids = [1.2, 3.4, 6.5, 10.4, 13.5, 16.4, 19.6, 21.6]
     for i, t in enumerate(mids):
         sc.frame_set(f(t)); sc.render.filepath = os.path.join(OUT, f'still_{i+1}_{t}.png'); bpy.ops.render.render(write_still=True)
