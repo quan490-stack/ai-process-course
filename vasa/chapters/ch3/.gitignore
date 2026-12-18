@@ -1,0 +1,5 @@
+out/frames_*/
+out/*.log
+mix.wav
+*.mp4
+!out/ch3-preview.mp4
