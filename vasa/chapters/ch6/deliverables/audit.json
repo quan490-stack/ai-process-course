@@ -1,0 +1,26 @@
+{
+ "assets": [
+  "cannon_01",
+  "dining_table",
+  "dutch_ship_large_01",
+  "dutch_ship_large_02",
+  "modular_wooden_pier",
+  "painted_wooden_chair_01",
+  "ship_pinnace",
+  "wooden_barrels_01",
+  "wooden_bookshelf_worn",
+  "wooden_bucket_01",
+  "wooden_crate_01",
+  "wooden_lantern_01"
+ ],
+ "procedural_allowed": [
+  "blame",
+  "dimh",
+  "dimlen",
+  "dimtick1",
+  "dimtick2",
+  "floor",
+  "wline"
+ ],
+ "unsourced": []
+}
