@@ -4,3 +4,4 @@ out/stills/sheet*.png
 out/*.log
 mix.wav
 __pycache__/
+out/stills/
