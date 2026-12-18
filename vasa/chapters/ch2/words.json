@@ -1,0 +1,805 @@
+{
+"source": "ElevenLabs scribe v1 transcription of voice.mp3 (eleven_v4, Christian)",
+"words": [
+{
+"text": "Every",
+"start": 0.12,
+"end": 0.36
+},
+{
+"text": "great",
+"start": 0.44,
+"end": 0.68
+},
+{
+"text": "ship",
+"start": 0.76,
+"end": 1.04
+},
+{
+"text": "begins",
+"start": 1.22,
+"end": 1.54
+},
+{
+"text": "with",
+"start": 1.58,
+"end": 1.78
+},
+{
+"text": "one",
+"start": 1.86,
+"end": 2.0
+},
+{
+"text": "person",
+"start": 2.12,
+"end": 2.6
+},
+{
+"text": "who",
+"start": 2.68,
+"end": 2.78
+},
+{
+"text": "understands",
+"start": 2.82,
+"end": 3.42
+},
+{
+"text": "it.",
+"start": 3.48,
+"end": 3.64
+},
+{
+"text": "For",
+"start": 4.059,
+"end": 4.16
+},
+{
+"text": "Vasa,",
+"start": 4.22,
+"end": 4.64
+},
+{
+"text": "that",
+"start": 5.0,
+"end": 5.18
+},
+{
+"text": "person",
+"start": 5.24,
+"end": 5.72
+},
+{
+"text": "was",
+"start": 5.78,
+"end": 5.94
+},
+{
+"text": "Henrik",
+"start": 6.02,
+"end": 6.4
+},
+{
+"text": "Hybertsson,",
+"start": 6.48,
+"end": 7.06
+},
+{
+"text": "a",
+"start": 7.42,
+"end": 7.48
+},
+{
+"text": "Dutch-born",
+"start": 7.6,
+"end": 8.2
+},
+{
+"text": "master",
+"start": 8.4,
+"end": 8.82
+},
+{
+"text": "shipbuilder,",
+"start": 8.92,
+"end": 9.5
+},
+{
+"text": "the",
+"start": 9.86,
+"end": 9.96
+},
+{
+"text": "king's",
+"start": 10.04,
+"end": 10.5
+},
+{
+"text": "chief",
+"start": 10.58,
+"end": 10.9
+},
+{
+"text": "builder.",
+"start": 11.0,
+"end": 11.36
+},
+{
+"text": "Nobody",
+"start": 11.9,
+"end": 12.26
+},
+{
+"text": "builds",
+"start": 12.34,
+"end": 12.52
+},
+{
+"text": "a",
+"start": 12.56,
+"end": 12.62
+},
+{
+"text": "ship",
+"start": 12.68,
+"end": 12.86
+},
+{
+"text": "like",
+"start": 12.9,
+"end": 13.06
+},
+{
+"text": "this",
+"start": 13.12,
+"end": 13.3
+},
+{
+"text": "alone,",
+"start": 13.38,
+"end": 13.78
+},
+{
+"text": "but",
+"start": 14.16,
+"end": 14.36
+},
+{
+"text": "every",
+"start": 14.44,
+"end": 14.66
+},
+{
+"text": "plank",
+"start": 14.8,
+"end": 15.16
+},
+{
+"text": "answers",
+"start": 15.34,
+"end": 15.7
+},
+{
+"text": "to",
+"start": 15.74,
+"end": 15.86
+},
+{
+"text": "someone.",
+"start": 15.92,
+"end": 16.34
+},
+{
+"text": "He",
+"start": 16.76,
+"end": 16.84
+},
+{
+"text": "would",
+"start": 16.88,
+"end": 17.04
+},
+{
+"text": "never",
+"start": 17.18,
+"end": 17.46
+},
+{
+"text": "see",
+"start": 17.6,
+"end": 17.72
+},
+{
+"text": "her",
+"start": 17.76,
+"end": 17.9
+},
+{
+"text": "finished.",
+"start": 17.96,
+"end": 18.4
+},
+{
+"text": "Before",
+"start": 18.9,
+"end": 19.22
+},
+{
+"text": "the",
+"start": 19.26,
+"end": 19.34
+},
+{
+"text": "ship",
+"start": 19.38,
+"end": 19.56
+},
+{
+"text": "was",
+"start": 19.6,
+"end": 19.74
+},
+{
+"text": "finished,",
+"start": 19.8,
+"end": 20.22
+},
+{
+"text": "Hybertsson",
+"start": 20.54,
+"end": 21.06
+},
+{
+"text": "died.",
+"start": 21.16,
+"end": 21.52
+},
+{
+"text": "The",
+"start": 21.94,
+"end": 22.04
+},
+{
+"text": "work",
+"start": 22.1,
+"end": 22.36
+},
+{
+"text": "did",
+"start": 22.54,
+"end": 22.72
+},
+{
+"text": "not",
+"start": 22.8,
+"end": 23.02
+},
+{
+"text": "stop.",
+"start": 23.12,
+"end": 23.46
+},
+{
+"text": "It",
+"start": 23.88,
+"end": 24.0
+},
+{
+"text": "could",
+"start": 24.08,
+"end": 24.28
+},
+{
+"text": "not.",
+"start": 24.32,
+"end": 24.58
+},
+{
+"text": "A",
+"start": 25.0,
+"end": 25.1
+},
+{
+"text": "king",
+"start": 25.2,
+"end": 25.56
+},
+{
+"text": "was",
+"start": 25.62,
+"end": 25.76
+},
+{
+"text": "waiting.",
+"start": 25.82,
+"end": 26.18
+},
+{
+"text": "His",
+"start": 26.58,
+"end": 26.7
+},
+{
+"text": "assistant,",
+"start": 26.74,
+"end": 27.28
+},
+{
+"text": "Hein",
+"start": 27.52,
+"end": 27.74
+},
+{
+"text": "Jakobsson,",
+"start": 27.8,
+"end": 28.42
+},
+{
+"text": "took",
+"start": 28.6,
+"end": 28.74
+},
+{
+"text": "over",
+"start": 28.82,
+"end": 28.98
+},
+{
+"text": "the",
+"start": 29.02,
+"end": 29.1
+},
+{
+"text": "yard,",
+"start": 29.14,
+"end": 29.46
+},
+{
+"text": "and",
+"start": 29.72,
+"end": 29.8
+},
+{
+"text": "the",
+"start": 29.84,
+"end": 29.94
+},
+{
+"text": "building",
+"start": 29.98,
+"end": 30.36
+},
+{
+"text": "went",
+"start": 30.52,
+"end": 30.72
+},
+{
+"text": "on.",
+"start": 30.8,
+"end": 31.02
+},
+{
+"text": "Hybertsson",
+"start": 31.56,
+"end": 32.22
+},
+{
+"text": "knew",
+"start": 32.259,
+"end": 32.54
+},
+{
+"text": "how",
+"start": 32.6,
+"end": 32.7
+},
+{
+"text": "to",
+"start": 32.72,
+"end": 32.8
+},
+{
+"text": "build",
+"start": 32.86,
+"end": 33.08
+},
+{
+"text": "warships,",
+"start": 33.22,
+"end": 33.82
+},
+{
+"text": "but",
+"start": 34.16,
+"end": 34.24
+},
+{
+"text": "there",
+"start": 34.26,
+"end": 34.36
+},
+{
+"text": "was",
+"start": 34.4,
+"end": 34.54
+},
+{
+"text": "one",
+"start": 34.68,
+"end": 34.86
+},
+{
+"text": "thing",
+"start": 34.94,
+"end": 35.2
+},
+{
+"text": "he",
+"start": 35.28,
+"end": 35.36
+},
+{
+"text": "had",
+"start": 35.4,
+"end": 35.54
+},
+{
+"text": "not",
+"start": 35.6,
+"end": 35.86
+},
+{
+"text": "done.",
+"start": 35.9,
+"end": 36.22
+},
+{
+"text": "As",
+"start": 36.6,
+"end": 36.7
+},
+{
+"text": "far",
+"start": 36.76,
+"end": 36.88
+},
+{
+"text": "as",
+"start": 36.92,
+"end": 37.0
+},
+{
+"text": "the",
+"start": 37.04,
+"end": 37.12
+},
+{
+"text": "records",
+"start": 37.16,
+"end": 37.48
+},
+{
+"text": "show,",
+"start": 37.56,
+"end": 37.86
+},
+{
+"text": "he",
+"start": 38.16,
+"end": 38.24
+},
+{
+"text": "had",
+"start": 38.28,
+"end": 38.44
+},
+{
+"text": "never",
+"start": 38.54,
+"end": 38.76
+},
+{
+"text": "built",
+"start": 38.84,
+"end": 39.0
+},
+{
+"text": "a",
+"start": 39.06,
+"end": 39.12
+},
+{
+"text": "ship",
+"start": 39.18,
+"end": 39.5
+},
+{
+"text": "with",
+"start": 39.54,
+"end": 39.78
+},
+{
+"text": "two",
+"start": 39.86,
+"end": 40.1
+},
+{
+"text": "gun",
+"start": 40.22,
+"end": 40.38
+},
+{
+"text": "decks.",
+"start": 40.44,
+"end": 40.84
+},
+{
+"text": "One",
+"start": 41.3,
+"end": 41.44
+},
+{
+"text": "deck",
+"start": 41.5,
+"end": 41.66
+},
+{
+"text": "of",
+"start": 41.7,
+"end": 41.8
+},
+{
+"text": "guns",
+"start": 41.84,
+"end": 42.1
+},
+{
+"text": "was",
+"start": 42.14,
+"end": 42.26
+},
+{
+"text": "familiar.",
+"start": 42.32,
+"end": 42.8
+},
+{
+"text": "Two",
+"start": 43.28,
+"end": 43.62
+},
+{
+"text": "was",
+"start": 43.86,
+"end": 44.04
+},
+{
+"text": "new.",
+"start": 44.1,
+"end": 44.38
+},
+{
+"text": "Vasa",
+"start": 44.84,
+"end": 45.28
+},
+{
+"text": "was",
+"start": 45.46,
+"end": 45.58
+},
+{
+"text": "to",
+"start": 45.64,
+"end": 45.7
+},
+{
+"text": "be",
+"start": 45.76,
+"end": 45.86
+},
+{
+"text": "the",
+"start": 45.9,
+"end": 46.04
+},
+{
+"text": "first.",
+"start": 46.12,
+"end": 46.54
+},
+{
+"text": "A",
+"start": 47.0,
+"end": 47.06
+},
+{
+"text": "builder",
+"start": 47.16,
+"end": 47.48
+},
+{
+"text": "who",
+"start": 47.6,
+"end": 47.7
+},
+{
+"text": "would",
+"start": 47.72,
+"end": 47.88
+},
+{
+"text": "not",
+"start": 47.96,
+"end": 48.22
+},
+{
+"text": "see",
+"start": 48.3,
+"end": 48.44
+},
+{
+"text": "his",
+"start": 48.48,
+"end": 48.64
+},
+{
+"text": "ship",
+"start": 48.68,
+"end": 48.86
+},
+{
+"text": "afloat.",
+"start": 48.92,
+"end": 49.36
+},
+{
+"text": "A",
+"start": 49.7,
+"end": 49.8
+},
+{
+"text": "second",
+"start": 49.88,
+"end": 50.16
+},
+{
+"text": "builder",
+"start": 50.24,
+"end": 50.56
+},
+{
+"text": "stepping",
+"start": 50.92,
+"end": 51.22
+},
+{
+"text": "into",
+"start": 51.26,
+"end": 51.48
+},
+{
+"text": "another",
+"start": 51.54,
+"end": 51.86
+},
+{
+"text": "man's",
+"start": 51.94,
+"end": 52.24
+},
+{
+"text": "work,",
+"start": 52.32,
+"end": 52.6
+},
+{
+"text": "and",
+"start": 52.94,
+"end": 53.02
+},
+{
+"text": "a",
+"start": 53.06,
+"end": 53.16
+},
+{
+"text": "ship",
+"start": 53.24,
+"end": 53.48
+},
+{
+"text": "unlike",
+"start": 53.64,
+"end": 54.08
+},
+{
+"text": "any",
+"start": 54.18,
+"end": 54.42
+},
+{
+"text": "the",
+"start": 54.48,
+"end": 54.6
+},
+{
+"text": "first",
+"start": 54.66,
+"end": 54.92
+},
+{
+"text": "one",
+"start": 54.98,
+"end": 55.1
+},
+{
+"text": "had",
+"start": 55.14,
+"end": 55.36
+},
+{
+"text": "ever",
+"start": 55.44,
+"end": 55.62
+},
+{
+"text": "made.",
+"start": 55.72,
+"end": 56.02
+},
+{
+"text": "Whatever",
+"start": 56.4,
+"end": 56.68
+},
+{
+"text": "came",
+"start": 56.78,
+"end": 56.96
+},
+{
+"text": "next,",
+"start": 57.0,
+"end": 57.36
+},
+{
+"text": "it",
+"start": 57.68,
+"end": 57.76
+},
+{
+"text": "was",
+"start": 57.8,
+"end": 57.94
+},
+{
+"text": "no",
+"start": 58.02,
+"end": 58.14
+},
+{
+"text": "longer",
+"start": 58.24,
+"end": 58.66
+},
+{
+"text": "in",
+"start": 58.72,
+"end": 58.8
+},
+{
+"text": "his",
+"start": 58.86,
+"end": 59.02
+},
+{
+"text": "hands.",
+"start": 59.08,
+"end": 59.5
+}
+]
+}

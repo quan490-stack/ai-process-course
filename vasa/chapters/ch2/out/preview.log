@@ -1,0 +1,14 @@
+shot 1: frames 1-97
+/home/user/ai-process-course/vasa/chapters/ch2/scene.py:26: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  wd = bpy.data.worlds.new('w'); sc.world = wd; wd.use_nodes = True
+/home/user/ai-process-course/vasa/chapters/ch2/scene.py:83: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m = bpy.data.materials.new('m'); m.use_nodes = True
+/home/user/ai-process-course/vasa/chapters/ch2/scene.py:41: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  if not m or not m.use_nodes: continue
+shot 2: frames 98-286
+/home/user/ai-process-course/vasa/chapters/ch2/scene.py:26: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  wd = bpy.data.worlds.new('w'); sc.world = wd; wd.use_nodes = True
+/home/user/ai-process-course/vasa/chapters/ch2/scene.py:83: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m = bpy.data.materials.new('m'); m.use_nodes = True
+/home/user/ai-process-course/vasa/chapters/ch2/scene.py:41: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  if not m or not m.use_nodes: continue

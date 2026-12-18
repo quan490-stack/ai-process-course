@@ -1,0 +1,90 @@
+/home/user/ai-process-course/vasa/chapters/ch2/scene.py:26: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  wd = bpy.data.worlds.new('w'); sc.world = wd; wd.use_nodes = True
+/home/user/ai-process-course/vasa/chapters/ch2/scene.py:83: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m = bpy.data.materials.new('m'); m.use_nodes = True
+21:32:33 | INFO: Data are loaded, start creating Blender stuff
+21:32:33 | INFO: Blender create Mesh node x-Boats-Dutch-large-baseA-joined
+21:32:33 | INFO: Blender create Mesh node x-Boats-Dutch-large-sails-closed-joined
+21:32:33 | INFO: Blender create Mesh node Plane.067
+21:32:33 | INFO: glTF import finished in 0.29s
+/home/user/ai-process-course/vasa/chapters/ch2/scene.py:41: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  if not m or not m.use_nodes: continue
+21:32:33 | INFO: Data are loaded, start creating Blender stuff
+21:32:33 | INFO: Blender create Mesh node mesh.013
+21:32:33 | INFO: Blender create Mesh node Plane.040
+21:32:33 | INFO: Blender create Mesh node Plane.052
+21:32:33 | INFO: Blender create Mesh node Plane.056
+21:32:33 | INFO: Blender create Mesh node Plane.061
+21:32:33 | INFO: Blender create Mesh node Plane.062
+21:32:33 | INFO: Blender create Mesh node Plane.063
+21:32:33 | INFO: glTF import finished in 0.21s
+21:32:33 | INFO: Data are loaded, start creating Blender stuff
+21:32:33 | INFO: Blender create Mesh node Plane.018
+21:32:33 | INFO: Blender create Mesh node Plane.025
+21:32:34 | INFO: Blender create Mesh node Plane.026
+21:32:34 | INFO: Blender create Mesh node Plane.020
+21:32:34 | INFO: Blender create Mesh node Plane.028
+21:32:34 | INFO: Blender create Mesh node Plane.024
+21:32:34 | INFO: Blender create Mesh node Plane.027
+21:32:34 | INFO: Blender create Mesh node Plane.029
+21:32:34 | INFO: Blender create Mesh node Plane.021
+21:32:34 | INFO: Blender create Mesh node DiameterSmall.012
+21:32:34 | INFO: Blender create Mesh node DiameterSmall.030
+21:32:34 | INFO: Blender create Mesh node DiameterSmall.035
+21:32:34 | INFO: Blender create Mesh node DiameterSmall.004
+21:32:34 | INFO: Blender create Mesh node DiameterSmall.032
+21:32:34 | INFO: Blender create Mesh node DiameterSmall.034
+21:32:34 | INFO: Blender create Mesh node DiameterSmall.033
+21:32:34 | INFO: Blender create Mesh node Ring.077
+21:32:34 | INFO: Blender create Mesh node Ring.080
+21:32:34 | INFO: Blender create Mesh node Ring.061
+21:32:34 | INFO: glTF import finished in 0.12s
+21:32:34 | INFO: Data are loaded, start creating Blender stuff
+21:32:34 | INFO: Blender create Mesh node Cube.005
+21:32:34 | INFO: Blender create Mesh node Cube.020
+21:32:34 | INFO: Blender create Mesh node Cube.001
+21:32:34 | INFO: glTF import finished in 0.03s
+21:32:34 | INFO: Data are loaded, start creating Blender stuff
+21:32:34 | INFO: Blender create Mesh node Cube.005
+21:32:34 | INFO: Blender create Mesh node Cube.020
+21:32:34 | INFO: Blender create Mesh node Cube.001
+21:32:34 | INFO: glTF import finished in 0.02s
+21:32:34 | INFO: Data are loaded, start creating Blender stuff
+21:32:34 | INFO: Blender create Mesh node Cylinder
+21:32:34 | INFO: Blender create Mesh node Plane
+21:32:34 | INFO: glTF import finished in 0.02s
+21:32:34 | INFO: Data are loaded, start creating Blender stuff
+21:32:34 | INFO: Blender create Mesh node Cube.001
+21:32:34 | INFO: Blender create Mesh node Cube.004
+21:32:34 | INFO: Blender create Mesh node Cylinder.031
+21:32:34 | INFO: glTF import finished in 0.04s
+21:32:34 | INFO: Data are loaded, start creating Blender stuff
+21:32:34 | INFO: Blender create Mesh node Cube.001
+21:32:34 | INFO: Blender create Mesh node Cube.004
+21:32:34 | INFO: Blender create Mesh node Cylinder.031
+21:32:34 | INFO: glTF import finished in 0.03s
+21:32:34 | INFO: Data are loaded, start creating Blender stuff
+21:32:34 | INFO: Blender create Mesh node Cube.025
+21:32:34 | INFO: Blender create Mesh node Cube.068
+21:32:34 | INFO: Blender create Mesh node Cube.088
+21:32:34 | INFO: Blender create Mesh node Cylinder.016
+21:32:34 | INFO: Blender create Mesh node Cube.027
+21:32:34 | INFO: Blender create Mesh node Cube.003
+21:32:34 | INFO: Blender create Mesh node Cylinder.001
+21:32:34 | INFO: Blender create Mesh node Cylinder.002
+21:32:34 | INFO: Blender create Mesh node Cylinder.003
+21:32:34 | INFO: Blender create Mesh node Cylinder.039
+21:32:34 | INFO: glTF import finished in 0.18s
+00:04.422  render           | Saved: '/home/user/ai-process-course/vasa/chapters/ch2/out/stills/still_01_2.23.png'
+00:07.658  render           | Saved: '/home/user/ai-process-course/vasa/chapters/ch2/out/stills/still_02_8.37.png'
+00:12.109  render           | Saved: '/home/user/ai-process-course/vasa/chapters/ch2/out/stills/still_03_14.57.png'
+00:16.324  render           | Saved: '/home/user/ai-process-course/vasa/chapters/ch2/out/stills/still_04_19.61.png'
+00:19.946  render           | Saved: '/home/user/ai-process-course/vasa/chapters/ch2/out/stills/still_05_24.49.png'
+00:24.013  render           | Saved: '/home/user/ai-process-course/vasa/chapters/ch2/out/stills/still_06_29.32.png'
+00:27.874  render           | Saved: '/home/user/ai-process-course/vasa/chapters/ch2/out/stills/still_07_34.33.png'
+00:31.465  render           | Saved: '/home/user/ai-process-course/vasa/chapters/ch2/out/stills/still_08_39.19.png'
+00:35.537  render           | Saved: '/home/user/ai-process-course/vasa/chapters/ch2/out/stills/still_09_44.46.png'
+00:39.245  render           | Saved: '/home/user/ai-process-course/vasa/chapters/ch2/out/stills/still_10_50.51.png'
+00:41.571  render           | Saved: '/home/user/ai-process-course/vasa/chapters/ch2/out/stills/still_11_57.88.png'
+AUDIT OK
+/home/user/ai-process-course/vasa/chapters/ch2/out/stills_sheet.png (1920, 1440)
