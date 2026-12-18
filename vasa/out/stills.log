@@ -1,0 +1,231 @@
+/home/user/ai-process-course/vasa/scene.py:21: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  wd = bpy.data.worlds.new('w'); sc.world = wd; wd.use_nodes = True
+/home/user/ai-process-course/vasa/scene.py:71: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m = bpy.data.materials.new('m'); m.use_nodes = True
+04:36:09 | INFO: Data are loaded, start creating Blender stuff
+04:36:09 | INFO: Blender create Mesh node x-Boats-Dutch-large-baseA-joined
+04:36:09 | INFO: Blender create Mesh node x-Boats-Dutch-large-sails-closed-joined
+04:36:09 | INFO: Blender create Mesh node Plane.067
+04:36:09 | INFO: glTF import finished in 0.24s
+/home/user/ai-process-course/vasa/scene.py:29: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  if not m or not m.use_nodes: continue
+04:36:09 | INFO: Data are loaded, start creating Blender stuff
+04:36:09 | INFO: Blender create Mesh node mesh.013
+04:36:09 | INFO: Blender create Mesh node Plane.040
+04:36:09 | INFO: Blender create Mesh node Plane.052
+04:36:09 | INFO: Blender create Mesh node Plane.056
+04:36:09 | INFO: Blender create Mesh node Plane.061
+04:36:09 | INFO: Blender create Mesh node Plane.062
+04:36:09 | INFO: Blender create Mesh node Plane.063
+04:36:09 | INFO: glTF import finished in 0.15s
+04:36:09 | INFO: Data are loaded, start creating Blender stuff
+04:36:09 | INFO: Blender create Mesh node Plane.018
+04:36:09 | INFO: Blender create Mesh node Plane.025
+04:36:09 | INFO: Blender create Mesh node Plane.026
+04:36:09 | INFO: Blender create Mesh node Plane.020
+04:36:09 | INFO: Blender create Mesh node Plane.028
+04:36:09 | INFO: Blender create Mesh node Plane.024
+04:36:09 | INFO: Blender create Mesh node Plane.027
+04:36:09 | INFO: Blender create Mesh node Plane.029
+04:36:09 | INFO: Blender create Mesh node Plane.021
+04:36:09 | INFO: Blender create Mesh node DiameterSmall.012
+04:36:09 | INFO: Blender create Mesh node DiameterSmall.030
+04:36:09 | INFO: Blender create Mesh node DiameterSmall.035
+04:36:09 | INFO: Blender create Mesh node DiameterSmall.004
+04:36:09 | INFO: Blender create Mesh node DiameterSmall.032
+04:36:09 | INFO: Blender create Mesh node DiameterSmall.034
+04:36:09 | INFO: Blender create Mesh node DiameterSmall.033
+04:36:09 | INFO: Blender create Mesh node Ring.077
+04:36:09 | INFO: Blender create Mesh node Ring.080
+04:36:09 | INFO: Blender create Mesh node Ring.061
+04:36:09 | INFO: glTF import finished in 0.09s
+04:36:09 | INFO: Data are loaded, start creating Blender stuff
+04:36:09 | INFO: Blender create Mesh node Cube.005
+04:36:09 | INFO: Blender create Mesh node Cube.020
+04:36:09 | INFO: Blender create Mesh node Cube.001
+04:36:09 | INFO: glTF import finished in 0.02s
+04:36:09 | INFO: Data are loaded, start creating Blender stuff
+04:36:09 | INFO: Blender create Mesh node Cube.005
+04:36:09 | INFO: Blender create Mesh node Cube.020
+04:36:09 | INFO: Blender create Mesh node Cube.001
+04:36:09 | INFO: glTF import finished in 0.02s
+04:36:09 | INFO: Data are loaded, start creating Blender stuff
+04:36:09 | INFO: Blender create Mesh node Cylinder
+04:36:09 | INFO: Blender create Mesh node Plane
+04:36:09 | INFO: glTF import finished in 0.02s
+04:36:09 | INFO: Data are loaded, start creating Blender stuff
+04:36:09 | INFO: Blender create Mesh node Cube.001
+04:36:09 | INFO: Blender create Mesh node Cube.004
+04:36:09 | INFO: Blender create Mesh node Cylinder.031
+04:36:09 | INFO: glTF import finished in 0.03s
+04:36:09 | INFO: Data are loaded, start creating Blender stuff
+04:36:09 | INFO: Blender create Mesh node Cube.025
+04:36:09 | INFO: Blender create Mesh node Cube.068
+04:36:10 | INFO: Blender create Mesh node Cube.088
+04:36:10 | INFO: Blender create Mesh node Cylinder.016
+04:36:10 | INFO: Blender create Mesh node Cube.027
+04:36:10 | INFO: Blender create Mesh node Cube.003
+04:36:10 | INFO: Blender create Mesh node Cylinder.001
+04:36:10 | INFO: Blender create Mesh node Cylinder.002
+04:36:10 | INFO: Blender create Mesh node Cylinder.003
+04:36:10 | INFO: Blender create Mesh node Cylinder.039
+04:36:10 | INFO: glTF import finished in 0.13s
+04:36:10 | INFO: Data are loaded, start creating Blender stuff
+04:36:10 | INFO: Blender create Mesh node Cube.001
+04:36:10 | INFO: Blender create Mesh node Cube.004
+04:36:10 | INFO: Blender create Mesh node Cylinder.031
+04:36:10 | INFO: glTF import finished in 0.03s
+04:36:10 | INFO: Data are loaded, start creating Blender stuff
+04:36:10 | INFO: Blender create Mesh node Cube.001
+04:36:10 | INFO: Blender create Mesh node Cube.004
+04:36:10 | INFO: Blender create Mesh node Cylinder.031
+04:36:10 | INFO: glTF import finished in 0.03s
+04:36:10 | INFO: Data are loaded, start creating Blender stuff
+04:36:10 | INFO: Blender create Mesh node Cube.001
+04:36:10 | INFO: Blender create Mesh node Cube.004
+04:36:10 | INFO: Blender create Mesh node Cylinder.031
+04:36:10 | INFO: glTF import finished in 0.03s
+04:36:10 | INFO: Data are loaded, start creating Blender stuff
+04:36:10 | INFO: Blender create Mesh node Cube.001
+04:36:10 | INFO: Blender create Mesh node Cube.004
+04:36:10 | INFO: Blender create Mesh node Cylinder.031
+04:36:10 | INFO: glTF import finished in 0.03s
+04:36:10 | INFO: Data are loaded, start creating Blender stuff
+04:36:10 | INFO: Blender create Mesh node Cube.001
+04:36:10 | INFO: Blender create Mesh node Cube.004
+04:36:10 | INFO: Blender create Mesh node Cylinder.031
+04:36:10 | INFO: glTF import finished in 0.03s
+04:36:10 | INFO: Data are loaded, start creating Blender stuff
+04:36:10 | INFO: Blender create Mesh node Cube.001
+04:36:10 | INFO: Blender create Mesh node Cube.004
+04:36:10 | INFO: Blender create Mesh node Cylinder.031
+04:36:10 | INFO: glTF import finished in 0.03s
+04:36:10 | INFO: Data are loaded, start creating Blender stuff
+04:36:10 | INFO: Blender create Mesh node Cube.001
+04:36:10 | INFO: Blender create Mesh node Cube.004
+04:36:10 | INFO: Blender create Mesh node Cylinder.031
+04:36:10 | INFO: glTF import finished in 0.03s
+04:36:10 | INFO: Data are loaded, start creating Blender stuff
+04:36:10 | INFO: Blender create Mesh node Cube.001
+04:36:10 | INFO: Blender create Mesh node Cube.004
+04:36:10 | INFO: Blender create Mesh node Cylinder.031
+04:36:10 | INFO: glTF import finished in 0.03s
+04:36:10 | INFO: Data are loaded, start creating Blender stuff
+04:36:10 | INFO: Blender create Mesh node Cube.001
+04:36:10 | INFO: Blender create Mesh node Cube.004
+04:36:10 | INFO: Blender create Mesh node Cylinder.031
+04:36:10 | INFO: glTF import finished in 0.03s
+04:36:10 | INFO: Data are loaded, start creating Blender stuff
+04:36:10 | INFO: Blender create Mesh node Cube.001
+04:36:10 | INFO: Blender create Mesh node Cube.004
+04:36:10 | INFO: Blender create Mesh node Cylinder.031
+04:36:10 | INFO: glTF import finished in 0.04s
+04:36:10 | INFO: Data are loaded, start creating Blender stuff
+04:36:10 | INFO: Blender create Mesh node Cube.001
+04:36:10 | INFO: Blender create Mesh node Cube.004
+04:36:10 | INFO: Blender create Mesh node Cylinder.031
+04:36:10 | INFO: glTF import finished in 0.04s
+04:36:10 | INFO: Data are loaded, start creating Blender stuff
+04:36:10 | INFO: Blender create Mesh node Cube.001
+04:36:10 | INFO: Blender create Mesh node Cube.004
+04:36:10 | INFO: Blender create Mesh node Cylinder.031
+04:36:10 | INFO: glTF import finished in 0.04s
+04:36:10 | INFO: Data are loaded, start creating Blender stuff
+04:36:10 | INFO: Blender create Mesh node Cube.001
+04:36:10 | INFO: Blender create Mesh node Cube.004
+04:36:10 | INFO: Blender create Mesh node Cylinder.031
+04:36:10 | INFO: glTF import finished in 0.04s
+04:36:10 | INFO: Data are loaded, start creating Blender stuff
+04:36:10 | INFO: Blender create Mesh node Cube.001
+04:36:10 | INFO: Blender create Mesh node Cube.004
+04:36:10 | INFO: Blender create Mesh node Cylinder.031
+04:36:10 | INFO: glTF import finished in 0.04s
+04:36:10 | INFO: Data are loaded, start creating Blender stuff
+04:36:10 | INFO: Blender create Mesh node Cube.001
+04:36:10 | INFO: Blender create Mesh node Cube.004
+04:36:10 | INFO: Blender create Mesh node Cylinder.031
+04:36:10 | INFO: glTF import finished in 0.04s
+04:36:10 | INFO: Data are loaded, start creating Blender stuff
+04:36:10 | INFO: Blender create Mesh node Cube.001
+04:36:10 | INFO: Blender create Mesh node Cube.004
+04:36:10 | INFO: Blender create Mesh node Cylinder.031
+04:36:10 | INFO: glTF import finished in 0.04s
+04:36:10 | INFO: Data are loaded, start creating Blender stuff
+04:36:10 | INFO: Blender create Mesh node Cube.001
+04:36:10 | INFO: Blender create Mesh node Cube.004
+04:36:10 | INFO: Blender create Mesh node Cylinder.031
+04:36:10 | INFO: glTF import finished in 0.04s
+04:36:10 | INFO: Data are loaded, start creating Blender stuff
+04:36:10 | INFO: Blender create Mesh node Cube.001
+04:36:10 | INFO: Blender create Mesh node Cube.004
+04:36:10 | INFO: Blender create Mesh node Cylinder.031
+04:36:10 | INFO: glTF import finished in 0.04s
+04:36:10 | INFO: Data are loaded, start creating Blender stuff
+04:36:10 | INFO: Blender create Mesh node Cube.001
+04:36:10 | INFO: Blender create Mesh node Cube.004
+04:36:10 | INFO: Blender create Mesh node Cylinder.031
+04:36:10 | INFO: glTF import finished in 0.04s
+04:36:10 | INFO: Data are loaded, start creating Blender stuff
+04:36:10 | INFO: Blender create Mesh node Cube.001
+04:36:10 | INFO: Blender create Mesh node Cube.004
+04:36:10 | INFO: Blender create Mesh node Cylinder.031
+04:36:10 | INFO: glTF import finished in 0.04s
+04:36:10 | INFO: Data are loaded, start creating Blender stuff
+04:36:10 | INFO: Blender create Mesh node Cube.001
+04:36:11 | INFO: Blender create Mesh node Cube.004
+04:36:11 | INFO: Blender create Mesh node Cylinder.031
+04:36:11 | INFO: glTF import finished in 0.04s
+04:36:11 | INFO: Data are loaded, start creating Blender stuff
+04:36:11 | INFO: Blender create Mesh node Cube.001
+04:36:11 | INFO: Blender create Mesh node Cube.004
+04:36:11 | INFO: Blender create Mesh node Cylinder.031
+04:36:11 | INFO: glTF import finished in 0.04s
+04:36:11 | INFO: Data are loaded, start creating Blender stuff
+04:36:11 | INFO: Blender create Mesh node Cube.001
+04:36:11 | INFO: Blender create Mesh node Cube.004
+04:36:11 | INFO: Blender create Mesh node Cylinder.031
+04:36:11 | INFO: glTF import finished in 0.04s
+04:36:11 | INFO: Data are loaded, start creating Blender stuff
+04:36:11 | INFO: Blender create Mesh node Cube.001
+04:36:11 | INFO: Blender create Mesh node Cube.004
+04:36:11 | INFO: Blender create Mesh node Cylinder.031
+04:36:11 | INFO: glTF import finished in 0.05s
+04:36:11 | INFO: Data are loaded, start creating Blender stuff
+04:36:11 | INFO: Blender create Mesh node Cube.001
+04:36:11 | INFO: Blender create Mesh node Cube.004
+04:36:11 | INFO: Blender create Mesh node Cylinder.031
+04:36:11 | INFO: glTF import finished in 0.05s
+04:36:11 | INFO: Data are loaded, start creating Blender stuff
+04:36:11 | INFO: Blender create Mesh node Cube.001
+04:36:11 | INFO: Blender create Mesh node Cube.004
+04:36:11 | INFO: Blender create Mesh node Cylinder.031
+04:36:11 | INFO: glTF import finished in 0.05s
+04:36:11 | INFO: Data are loaded, start creating Blender stuff
+04:36:11 | INFO: Blender create Mesh node Cube.001
+04:36:11 | INFO: Blender create Mesh node Cube.004
+04:36:11 | INFO: Blender create Mesh node Cylinder.031
+04:36:11 | INFO: glTF import finished in 0.05s
+04:36:11 | INFO: Data are loaded, start creating Blender stuff
+04:36:11 | INFO: Blender create Mesh node Cube.001
+04:36:11 | INFO: Blender create Mesh node Cube.004
+04:36:11 | INFO: Blender create Mesh node Cylinder.031
+04:36:11 | INFO: glTF import finished in 0.05s
+04:36:11 | INFO: Data are loaded, start creating Blender stuff
+04:36:11 | INFO: Blender create Mesh node Cube.001
+04:36:11 | INFO: Blender create Mesh node Cube.004
+04:36:11 | INFO: Blender create Mesh node Cylinder.031
+04:36:11 | INFO: glTF import finished in 0.05s
+04:36:11 | INFO: Data are loaded, start creating Blender stuff
+04:36:11 | INFO: Blender create Mesh node Cube.001
+04:36:11 | INFO: Blender create Mesh node Cube.004
+04:36:11 | INFO: Blender create Mesh node Cylinder.031
+04:36:11 | INFO: glTF import finished in 0.05s
+00:07.377  render           | Saved: '/home/user/ai-process-course/vasa/out/stills/still_1_1.2.png'
+00:10.750  render           | Saved: '/home/user/ai-process-course/vasa/out/stills/still_2_3.4.png'
+00:14.510  render           | Saved: '/home/user/ai-process-course/vasa/out/stills/still_3_6.5.png'
+00:19.001  render           | Saved: '/home/user/ai-process-course/vasa/out/stills/still_4_10.4.png'
+00:22.061  render           | Saved: '/home/user/ai-process-course/vasa/out/stills/still_5_13.5.png'
+00:26.230  render           | Saved: '/home/user/ai-process-course/vasa/out/stills/still_6_16.4.png'
+00:31.146  render           | Saved: '/home/user/ai-process-course/vasa/out/stills/still_7_19.6.png'
+00:33.772  render           | Saved: '/home/user/ai-process-course/vasa/out/stills/still_8_21.6.png'
+AUDIT OK
