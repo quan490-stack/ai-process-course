@@ -1,0 +1,6 @@
+out/frames*/
+out/stills/still_*.png
+out/stills/sheet*.png
+out/*.log
+mix.wav
+__pycache__/
