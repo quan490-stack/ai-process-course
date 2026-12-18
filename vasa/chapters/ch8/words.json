@@ -1,0 +1,392 @@
+[
+ {
+  "text": "After",
+  "start": 0.0,
+  "end": 0.32
+ },
+ {
+  "text": "the",
+  "start": 0.36,
+  "end": 0.4
+ },
+ {
+  "text": "raising,",
+  "start": 0.48,
+  "end": 1.28
+ },
+ {
+  "text": "the",
+  "start": 1.36,
+  "end": 1.44
+ },
+ {
+  "text": "real",
+  "start": 1.6,
+  "end": 1.92
+ },
+ {
+  "text": "danger",
+  "start": 2.0,
+  "end": 2.32
+ },
+ {
+  "text": "began.",
+  "start": 2.4,
+  "end": 3.12
+ },
+ {
+  "text": "More",
+  "start": 3.36,
+  "end": 3.52
+ },
+ {
+  "text": "than",
+  "start": 3.64,
+  "end": 3.76
+ },
+ {
+  "text": "three",
+  "start": 3.84,
+  "end": 4.08
+ },
+ {
+  "text": "centuries",
+  "start": 4.24,
+  "end": 4.72
+ },
+ {
+  "text": "underwater",
+  "start": 4.8,
+  "end": 5.36
+ },
+ {
+  "text": "had",
+  "start": 5.44,
+  "end": 5.68
+ },
+ {
+  "text": "soaked",
+  "start": 5.76,
+  "end": 6.08
+ },
+ {
+  "text": "the",
+  "start": 6.16,
+  "end": 6.24
+ },
+ {
+  "text": "oak",
+  "start": 6.32,
+  "end": 6.48
+ },
+ {
+  "text": "through.",
+  "start": 6.64,
+  "end": 7.24
+ },
+ {
+  "text": "Left",
+  "start": 7.44,
+  "end": 7.6
+ },
+ {
+  "text": "to",
+  "start": 7.68,
+  "end": 7.76
+ },
+ {
+  "text": "dry,",
+  "start": 8.0,
+  "end": 8.48
+ },
+ {
+  "text": "it",
+  "start": 8.52,
+  "end": 8.56
+ },
+ {
+  "text": "could",
+  "start": 8.64,
+  "end": 8.8
+ },
+ {
+  "text": "crack.",
+  "start": 8.88,
+  "end": 9.36
+ },
+ {
+  "text": "So",
+  "start": 9.76,
+  "end": 9.84
+ },
+ {
+  "text": "the",
+  "start": 9.92,
+  "end": 10.0
+ },
+ {
+  "text": "water",
+  "start": 10.08,
+  "end": 10.32
+ },
+ {
+  "text": "was",
+  "start": 10.4,
+  "end": 10.64
+ },
+ {
+  "text": "slowly",
+  "start": 10.8,
+  "end": 11.04
+ },
+ {
+  "text": "replaced",
+  "start": 11.12,
+  "end": 11.6
+ },
+ {
+  "text": "with",
+  "start": 11.68,
+  "end": 11.84
+ },
+ {
+  "text": "polyethylene",
+  "start": 11.92,
+  "end": 12.64
+ },
+ {
+  "text": "glycol,",
+  "start": 12.72,
+  "end": 13.52
+ },
+ {
+  "text": "a",
+  "start": 13.6,
+  "end": 13.68
+ },
+ {
+  "text": "wax-like",
+  "start": 13.72,
+  "end": 14.24
+ },
+ {
+  "text": "preservative.",
+  "start": 14.36,
+  "end": 15.16
+ },
+ {
+  "text": "The",
+  "start": 15.36,
+  "end": 15.44
+ },
+ {
+  "text": "treatment",
+  "start": 15.48,
+  "end": 15.92
+ },
+ {
+  "text": "took",
+  "start": 16.0,
+  "end": 16.16
+ },
+ {
+  "text": "more",
+  "start": 16.32,
+  "end": 16.48
+ },
+ {
+  "text": "than",
+  "start": 16.56,
+  "end": 16.72
+ },
+ {
+  "text": "a",
+  "start": 16.76,
+  "end": 16.8
+ },
+ {
+  "text": "decade.",
+  "start": 16.96,
+  "end": 17.52
+ },
+ {
+  "text": "On",
+  "start": 18.0,
+  "end": 18.08
+ },
+ {
+  "text": "the",
+  "start": 18.16,
+  "end": 18.24
+ },
+ {
+  "text": "fifteenth",
+  "start": 18.28,
+  "end": 18.72
+ },
+ {
+  "text": "of",
+  "start": 18.76,
+  "end": 18.8
+ },
+ {
+  "text": "June,",
+  "start": 18.88,
+  "end": 19.36
+ },
+ {
+  "text": "nineteen",
+  "start": 19.44,
+  "end": 19.76
+ },
+ {
+  "text": "ninety,",
+  "start": 19.84,
+  "end": 20.48
+ },
+ {
+  "text": "the",
+  "start": 20.52,
+  "end": 20.56
+ },
+ {
+  "text": "Vasa",
+  "start": 20.64,
+  "end": 20.96
+ },
+ {
+  "text": "Museum",
+  "start": 21.04,
+  "end": 21.52
+ },
+ {
+  "text": "opened",
+  "start": 21.68,
+  "end": 21.92
+ },
+ {
+  "text": "its",
+  "start": 22.0,
+  "end": 22.16
+ },
+ {
+  "text": "doors.",
+  "start": 22.24,
+  "end": 22.84
+ },
+ {
+  "text": "The",
+  "start": 23.04,
+  "end": 23.12
+ },
+ {
+  "text": "ship",
+  "start": 23.2,
+  "end": 23.44
+ },
+ {
+  "text": "that",
+  "start": 23.52,
+  "end": 23.68
+ },
+ {
+  "text": "failed",
+  "start": 23.84,
+  "end": 24.16
+ },
+ {
+  "text": "on",
+  "start": 24.2,
+  "end": 24.24
+ },
+ {
+  "text": "its",
+  "start": 24.32,
+  "end": 24.48
+ },
+ {
+  "text": "first",
+  "start": 24.56,
+  "end": 24.8
+ },
+ {
+  "text": "voyage",
+  "start": 24.88,
+  "end": 25.36
+ },
+ {
+  "text": "is",
+  "start": 25.52,
+  "end": 25.68
+ },
+ {
+  "text": "now",
+  "start": 25.76,
+  "end": 25.84
+ },
+ {
+  "text": "the",
+  "start": 25.96,
+  "end": 26.08
+ },
+ {
+  "text": "best-preserved",
+  "start": 26.24,
+  "end": 26.88
+ },
+ {
+  "text": "ship",
+  "start": 27.04,
+  "end": 27.28
+ },
+ {
+  "text": "of",
+  "start": 27.36,
+  "end": 27.44
+ },
+ {
+  "text": "its",
+  "start": 27.52,
+  "end": 27.6
+ },
+ {
+  "text": "age.",
+  "start": 27.76,
+  "end": 28.36
+ },
+ {
+  "text": "So,",
+  "start": 28.64,
+  "end": 29.2
+ },
+ {
+  "text": "what",
+  "start": 29.44,
+  "end": 29.52
+ },
+ {
+  "text": "went",
+  "start": 29.6,
+  "end": 29.76
+ },
+ {
+  "text": "wrong?",
+  "start": 29.84,
+  "end": 30.52
+ },
+ {
+  "text": "Now",
+  "start": 30.8,
+  "end": 30.96
+ },
+ {
+  "text": "you",
+  "start": 31.04,
+  "end": 31.12
+ },
+ {
+  "text": "know.",
+  "start": 31.2,
+  "end": 31.76
+ }
+]

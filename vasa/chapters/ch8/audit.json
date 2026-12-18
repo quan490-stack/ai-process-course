@@ -1,0 +1,19 @@
+{
+ "assets": [
+  "cannon_01",
+  "dutch_ship_large_01",
+  "dutch_ship_large_02",
+  "modular_wooden_pier",
+  "ship_pinnace",
+  "wooden_barrels_01",
+  "wooden_bucket_01",
+  "wooden_crate_01",
+  "wooden_lantern_01"
+ ],
+ "procedural_allowed": [
+  "floor",
+  "peg_liquid",
+  "redline"
+ ],
+ "unsourced": []
+}
