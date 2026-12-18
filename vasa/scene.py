@@ -6,14 +6,19 @@ from mathutils import Vector
 
 OUT, MODE = sys.argv[sys.argv.index('--')+1:][:2]
 HERE = os.path.dirname(os.path.abspath(__file__))
-FPS = 15
-W, H = (640, 360) if MODE == 'stills' else (960, 540)
+FPS = int(os.environ.get('FPS', 24))
+W, H = (640, 360) if MODE == 'stills' else (int(os.environ.get('RW', 960)), int(os.environ.get('RH', 540)))
 PROCEDURAL = {'floor', 'route', 'route_end', 'fadeplane'}   # allowed non-downloaded objects (look-file items)
 ACCENT = (1.0, 0.02, 0.01, 1)
 bpy.ops.wm.read_factory_settings(use_empty=True)
 sc = bpy.context.scene
 sc.render.engine = 'CYCLES'; sc.cycles.device = 'CPU'
-sc.cycles.samples = 20; sc.cycles.use_denoising = True
+sc.cycles.samples = int(os.environ.get('SAMPLES', 12)); sc.cycles.use_denoising = True
+sc.cycles.use_adaptive_sampling = True; sc.cycles.adaptive_threshold = 0.03
+sc.cycles.seed = 0; sc.cycles.use_animated_seed = False        # same noise every frame: no shimmer
+sc.cycles.max_bounces = 4; sc.cycles.diffuse_bounces = 2; sc.cycles.glossy_bounces = 2
+sc.render.use_persistent_data = True                           # keep the scene in memory between frames
+sc.render.use_motion_blur = True; sc.render.motion_blur_shutter = 0.5
 sc.render.resolution_x, sc.render.resolution_y = W, H
 sc.render.fps = FPS
 sc.view_settings.view_transform = 'AgX'
@@ -127,47 +132,50 @@ if bad:
     print('AUDIT FAILED', bad); sys.exit(1)
 print('AUDIT OK')
 
-# ---- camera + shots keyed to word times (seconds) ----
+# ---- camera + shots keyed to word times (seconds): smooth, eased, tracked at a target empty ----
 bpy.ops.object.camera_add(); cam = bpy.context.object; sc.camera = cam; cam.data.lens = 38
-def look(l, t): return (Vector(t) - Vector(l)).to_track_quat('-Z', 'Y').to_euler()
+bpy.ops.object.empty_add(location=(0, 0, 0)); tgt = bpy.context.object; tgt.name = 'cam_target'
+tc = cam.constraints.new('TRACK_TO'); tc.target = tgt; tc.track_axis = 'TRACK_NEGATIVE_Z'; tc.up_axis = 'UP_Y'
 lan_p = lan_root.location
-SHOTS = [  # (t_start, t_end, cam0, cam1, tgt0, tgt1)  -- start times are word starts from the voiceover
- (0.00,  2.60, (lan_p.x+1.2, lan_p.y-1.6, PIER_TOP+0.5), (lan_p.x+0.6, lan_p.y-0.9, PIER_TOP+0.45), (lan_p.x, lan_p.y, PIER_TOP+0.3), (lan_p.x, lan_p.y, PIER_TOP+0.3)),   # "August tenth, 1628"
- (2.64,  4.12, (-26, -24, 7), (-20, -22, 6),  (0, 0, 8), (0, 0, 8)),                                   # "Stockholm harbour"
- (4.16,  9.30, (-24, -20, 6), (-15, -17, 8), (0, 0, 8), (0, 0, 10)),                                  # "pride of the Swedish navy ... maiden voyage"
- (9.36, 11.48, (-38, -12, 2.5), (-4, -9, 2.2), (30, 0, 1), (30, 0, 1)),                                # "She sails less than a mile"  (follows the red route)
- (11.52, 15.15, (-8, 10.5, 2.0), (-5, 11.5, 1.8), (-1, 19, 0.6), (-1, 19, 0.6)),                     # "about thirty people never come home"
+SHOTS = [  # (t_start, t_end, cam0, cam1, tgt0, tgt1)  start times = word starts from the voiceover
+ (0.00,  2.60, (lan_p.x+1.2, lan_p.y-1.6, PIER_TOP+0.5), (lan_p.x+0.7, lan_p.y-1.1, PIER_TOP+0.45), (lan_p.x, lan_p.y, PIER_TOP+0.3), (lan_p.x, lan_p.y, PIER_TOP+0.3)),
+ (2.64,  4.12, (-26, -24, 7), (-21, -22.5, 6.4),  (0, 0, 8), (0, 0, 8)),
+ (4.16,  9.30, (-24, -20, 6), (-15, -17, 8), (0, 0, 8), (0, 0, 10)),
+ (9.36, 11.48, (-30, -14, 3.0), (-17, -12, 2.8), (22, 0, 1), (28, 0, 1)),            # follows the red route
+ (11.52, 15.15, (-8, 10.5, 2.0), (-5, 11.5, 1.8), (-1, 19, 0.6), (-1, 19, 0.6)),
  (15.20, 17.55, (cannon_root.location.x+0.5, -11.5, PIER_TOP+1.2), (cannon_root.location.x+0.3, -10.6, PIER_TOP+1.0),
-  (cannon_root.location.x, -8.5, PIER_TOP+0.8), (cannon_root.location.x, -8.5, PIER_TOP+0.8)),         # "No battle. No enemy."
- (17.60, 20.42, (-8, -30, 6), (-6, -26, 5), (0, 0, 7), (0, 0, 4)),                                     # "Just a ship that should have floated" (it rolls)
- (20.48, 22.30, (-8, -26, 5), (-8, -26, 5), (0, 0, 2), (0, 0, 1)),                                     # "So what went wrong?"
+  (cannon_root.location.x, -8.5, PIER_TOP+0.8), (cannon_root.location.x, -8.5, PIER_TOP+0.8)),
+ (17.60, 20.42, (-8, -30, 6), (-6, -26, 5), (0, 0, 7), (0, 0, 4)),
+ (20.48, 22.30, (-8, -26, 5), (-8, -26, 5), (0, 0, 2), (0, 0, 1)),
 ]
 f = lambda t: int(round(t*FPS)) + 1
-for t0, t1, c0, c1, g0, g1 in SHOTS:
-    for fr, c, g in ((f(t0), c0, g0), (f(t1)-1, c1, g1)):
-        cam.location = c; cam.rotation_euler = look(c, g)
-        cam.keyframe_insert('location', frame=fr); cam.keyframe_insert('rotation_euler', frame=fr)
 def fcs(a):
     return a.fcurves if hasattr(a, 'fcurves') else a.layers[0].strips[0].channelbags[0].fcurves
-for fc in fcs(cam.animation_data.action):
-    pts = fc.keyframe_points
-    for i, k in enumerate(pts):
-        k.interpolation = 'LINEAR' if i % 2 == 0 else 'CONSTANT'   # linear within a shot, hard cut between shots
+def smooth(obj, kind='SINE', ease='EASE_IN_OUT'):
+    for fc in fcs(obj.animation_data.action):
+        for k in fc.keyframe_points: k.interpolation = kind; k.easing = ease
+for t0, t1, c0, c1, g0, g1 in SHOTS:
+    for fr, c, g in ((f(t0), c0, g0), (f(t1)-1, c1, g1)):
+        cam.location = c; cam.keyframe_insert('location', frame=fr)
+        tgt.location = g; tgt.keyframe_insert('location', frame=fr)
+for ob in (cam, tgt):
+    for fc in fcs(ob.animation_data.action):
+        for i, k in enumerate(fc.keyframe_points):
+            k.interpolation = 'SINE' if i % 2 == 0 else 'CONSTANT'   # eased move inside a shot, clean hold into the cut
+            k.easing = 'EASE_IN_OUT'
 
-# ship rolls over from "Just a ship..." and sinks into the black floor
-def key(obj, prop, frame, val, idx=None):
-    if idx is None: setattr(obj, prop, val)
-    else: getattr(obj, prop)[idx] = val
-    obj.keyframe_insert(prop, index=-1 if idx is None else idx, frame=frame)
-key(ship_root, 'rotation_euler', f(17.6), (0, 0, 0))
-key(ship_root, 'rotation_euler', f(19.9), (math.radians(28), 0, 0))
-key(ship_root, 'rotation_euler', f(21.8), (math.radians(70), 0, 0))
+def key(obj, prop, frame, val):
+    setattr(obj, prop, val); obj.keyframe_insert(prop, frame=frame)
+# ship rolls over from "Just a ship..." and sinks into the black floor (eased, single-axis so no flips)
+key(ship_root, 'rotation_euler', f(17.6), (0, 0, 0)); key(ship_root, 'rotation_euler', f(19.9), (math.radians(28), 0, 0)); key(ship_root, 'rotation_euler', f(21.8), (math.radians(70), 0, 0))
 z0 = ship_root.location.z
 key(ship_root, 'location', f(17.6), (0, 0, z0)); key(ship_root, 'location', f(20.0), (0, 0, z0)); key(ship_root, 'location', f(22.0), (0, 0, z0-14))
-# thirty lanterns: lights go out one by one on "never come home"
+smooth(ship_root, 'SINE', 'EASE_IN_OUT')
+# thirty lanterns shrink out over a third of a second each, one after another
 for i, l in enumerate(lanterns):
-    s = 1.0
-    key(l, 'scale', f(13.0 + i*0.05), (2.0, 2.0, 2.0)); key(l, 'scale', f(13.0 + i*0.05)+1, (0.0001, 0.0001, 0.0001))
+    a = f(13.0 + i*0.05)
+    key(l, 'scale', a, (2.0, 2.0, 2.0)); key(l, 'scale', a + 8, (0.0001, 0.0001, 0.0001))
+    smooth(l, 'SINE', 'EASE_IN_OUT')
 sc.frame_start, sc.frame_end = 1, f(22.2)
 
 if MODE == 'time':
@@ -177,4 +185,5 @@ elif MODE == 'stills':
     for i, t in enumerate(mids):
         sc.frame_set(f(t)); sc.render.filepath = os.path.join(OUT, f'still_{i+1}_{t}.png'); bpy.ops.render.render(write_still=True)
 else:
+    if os.environ.get('FRAMES'): sc.frame_start, sc.frame_end = map(int, os.environ['FRAMES'].split('-'))
     sc.render.filepath = os.path.join(OUT, 'f_'); bpy.ops.render.render(animation=True)

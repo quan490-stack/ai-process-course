@@ -3,10 +3,9 @@ import numpy as np, subprocess, wave
 SR = 44100; DUR = 22.4
 n = int(SR*DUR); t = np.arange(n)/SR
 rng = np.random.default_rng(7)
-def lp(x, fc):
-    a = np.exp(-2*np.pi*fc/SR); y = np.zeros_like(x); s = 0.0
-    for i in range(len(x)): s = (1-a)*x[i] + a*s; y[i] = s
-    return y
+from scipy.signal import lfilter
+def lp(x, fc):   # one-pole low-pass, vectorised (was a Python loop)
+    a = np.exp(-2*np.pi*fc/SR); return lfilter([1-a], [1, -a], x)
 def env(t0, t1, fi=0.5, fo=0.5):
     e = np.zeros(n); i0, i1 = int(t0*SR), int(min(t1, DUR)*SR)
     e[i0:i1] = 1; k = int(fi*SR); e[i0:i0+k] *= np.linspace(0, 1, min(k, i1-i0)); k = int(fo*SR); e[i1-k:i1] *= np.linspace(1, 0, k); return e

@@ -1,5 +1,7 @@
 assets/
-out/*/still_*.png
-out/frames/
+out/frames*/
+out/stills/still_*.png
+out/t/
+out/*.txt
 probe*.py
 __pycache__/
