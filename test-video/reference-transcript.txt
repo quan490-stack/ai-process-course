@@ -1,0 +1,125 @@
+[0:00] 3D documentaries are going insanely viral right now.
+[0:03] This channel, Black Files, has pulled 57,894,256 views in total, which is roughly $150,000.
+[0:13] And every video uses the exact same formula.
+[0:16] One true story, real archive staged in 3D on a black floor, one red color on what matters,
+[0:22] and a narrator who never tells you the answer too early.
+[0:25] So today, I'm going to show you how to make these videos very easily with Claude,
+[0:29] without ever learning Blender or having any 3D experience.
+[0:32] Just take a look at what I made.
+[0:56] Claude built that whole heist in 3D.
+[0:59] The street, the tunnel, the crew, the vault.
+[1:02] I never moved a single object in Blender.
+[1:04] Claude did everything.
+[1:06] From the research, to the 3D world, to the animation, to the sound.
+[1:10] Alright, so I'm going to show you two ways of making these.
+[1:13] A freeway and a faster and better way.
+[1:15] I'll show you the best way right now and the free one at the end.
+[1:18] To make these videos, there are three main parts.
+[1:21] The first is the story.
+[1:23] The second is the 3D world.
+[1:25] And the last is the film itself.
+[1:27] The voice, the camera, the render, and the sound.
+[1:30] I'll go through each one so you can follow along.
+[1:32] But first, the setup.
+[1:34] You only do this once.
+[1:35] The first thing you'll need is the Claude Desktop app.
+[1:38] I used Opus 5.5 for this.
+[1:40] Claude Pro is enough to start.
+[1:42] Then you need Blender.
+[1:44] Just search for Blender on the internet, go to their official website,
+[1:47] click download and install it.
+[1:49] It's completely free.
+[1:50] You don't need to know how to use it.
+[1:52] The only thing you need to do is install the Blender MCP add-on.
+[1:55] Open Blender, press N, go to the MCP tab and click Start Server.
+[2:00] That's what lets Claude control Blender for you.
+[2:03] Next, make a free Sketchfab account, go to your settings and copy your API token.
+[2:08] Sketchfab has thousands of real 3D models and that's where most of the world comes from.
+[2:12] For the voice, I used Kokoro, which is a free AI voice that runs on your own computer.
+[2:17] You can also use 11 labs or just record yourself.
+[2:21] I picked my own story, the Banco Central Heist.
+[2:23] We started with the pilot, which is the 30 second cold open,
+[2:26] and took it through every single step.
+[2:28] Once the pilot works, every chapter after it goes way faster.
+[2:32] Now this next step is the one most people skip,
+[2:35] and it's the reason most AI 3D looks cheap.
+[2:38] Claude knows what a documentary is, but it doesn't know what a good one looks like.
+[2:42] So the Krelux kit shows it.
+[2:43] It comes with a study of the best channels in this style already built in.
+[2:47] 20 videos, 336 frames, sorted into shot types.
+[2:52] An old newspaper lying in the dark.
+[2:54] A red root across a map.
+[2:56] One object on a plinth.
+[2:57] A building cut in half.
+[2:59] You pick a benchmark frame, and from then on,
+[3:02] no shot gets animated until it matches a real frame side by side.
+[3:06] This makes a massive difference.
+[3:08] Then it does the research.
+[3:09] Every fact needs two sources before it can go in the script.
+[3:12] And if two sources give different numbers, Claude doesn't just pick one.
+[3:16] It stops and asks you what to do.
+[3:18] Then it writes the cold open.
+[3:20] A place, the stakes, and it stops right before the answer.
+[3:23] Alright, part two.
+[3:24] The 3D world.
+[3:26] The main rule here is that Claude doesn't make anything.
+[3:29] It finds it.
+[3:30] Anything built from scratch looks like a computer made it.
+[3:33] Anything real already looks real.
+[3:35] So Claude searches Sketchfab and Polyhaven for real 3D models and textures,
+[3:40] plus real maps and archive photos.
+[3:42] It reads the license on every single one, and logs it in a file with the link.
+[3:47] For this film, that was more than 80 real assets.
+[3:50] The bank, the houses on the street, the cars, the trees, the utility poles,
+[3:55] and the shovels, buckets, and air compressor in the tunnel.
+[3:58] For the crew, Claude uses motion capture from Mixamo,
+[4:01] which is Adobe's free animation library.
+[4:04] Digging, crawling, carrying.
+[4:06] That's why they move like real people and not robots.
+[4:09] Then the kit does something I really like, which is an audit.
+[4:12] Before every render, a script checks every single object in the scene.
+[4:17] If something wasn't downloaded from a real source, it fails, and Claude has to replace it.
+[4:22] That one rule is why this never looks like a video game.
+[4:25] And then there's one look file for the whole film.
+[4:28] Same black floor, same light, same color grade, in every scene.
+[4:32] You pick one accent color.
+[4:34] I picked red.
+[4:35] And red only goes on what matters.
+[4:37] The tunnel, the route, and the money.
+[4:40] That covers the world.
+[4:41] Now let's talk about the film itself.
+[4:43] First, the voice.
+[4:45] Claude writes the script.
+[4:46] The voice reads it, and then Claude gets the exact timing of every word
+[4:50] with a free tool called Faster Whisper.
+[4:52] That way, every camera move and every cut lands right on a word.
+[4:56] Then, before any long render, Claude renders the keyframes as stills
+[5:01] and puts them on one sheet for you to approve.
+[5:03] You just say something like, brighter, or that building needs more detail,
+[5:07] and it fixes only that.
+[5:09] The reason this matters is that stills take minutes, while a full render takes hours.
+[5:14] So every fix you catch on a still saves you a whole night of rendering.
+[5:18] Then, the camera.
+[5:20] It's one continuous move through the whole film.
+[5:22] Every time the place changes, something covers the frame for a split second,
+[5:26] like a flash or a cut straight through the ground.
+[5:29] Watch this.
+[5:30] That's two completely different scenes.
+[5:32] Then, the render budget.
+[5:34] Claude times a few frames on your computer
+[5:36] and tells you exactly how long the film will take.
+[5:39] On my RTX 4060, the heavy shots took about 30 seconds a frame at 1440p,
+[5:44] and if it's too long, it tells you what to cut first.
+[5:47] Last is the sound, in four layers.
+[5:50] The voice, one music track, an ambience for every place,
+[5:53] and a hit for every event.
+[5:55] Claude can't hear, so it doesn't guess.
+[5:57] It knows the exact frame of every cut and every impact,
+[6:01] and puts a sound right on it.
+[6:02] And everything dips a little whenever the voice talks.
+[6:05] Then, the final render.
+[6:07] It even gives you four thumbnail options made from your own scenes.
+[6:10] As you can see, the result is really impressive.
+[6:13] And that was just the pilot.
+[6:14] The kit then takes the same 10 steps through every chapter,
+[6:18] until you have a full 10-15 minute documentary.
