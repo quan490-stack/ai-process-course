@@ -1,0 +1,392 @@
+[
+{
+"text": "Two",
+"start": 0.0,
+"end": 0.24
+},
+{
+"text": "gun",
+"start": 0.4,
+"end": 0.64
+},
+{
+"text": "decks.",
+"start": 0.72,
+"end": 1.44
+},
+{
+"text": "Weight",
+"start": 1.68,
+"end": 1.92
+},
+{
+"text": "up",
+"start": 2.0,
+"end": 2.16
+},
+{
+"text": "high.",
+"start": 2.24,
+"end": 2.72
+},
+{
+"text": "Before",
+"start": 3.2,
+"end": 3.52
+},
+{
+"text": "the",
+"start": 3.56,
+"end": 3.6
+},
+{
+"text": "Vasa",
+"start": 3.68,
+"end": 4.0
+},
+{
+"text": "sails,",
+"start": 4.08,
+"end": 4.72
+},
+{
+"text": "the",
+"start": 4.8,
+"end": 4.88
+},
+{
+"text": "ship",
+"start": 4.96,
+"end": 5.2
+},
+{
+"text": "is",
+"start": 5.36,
+"end": 5.44
+},
+{
+"text": "tested.",
+"start": 5.52,
+"end": 6.28
+},
+{
+"text": "At",
+"start": 6.48,
+"end": 6.56
+},
+{
+"text": "the",
+"start": 6.64,
+"end": 6.68
+},
+{
+"text": "quayside,",
+"start": 6.72,
+"end": 7.52
+},
+{
+"text": "thirty",
+"start": 7.6,
+"end": 7.84
+},
+{
+"text": "men",
+"start": 7.92,
+"end": 8.16
+},
+{
+"text": "are",
+"start": 8.24,
+"end": 8.32
+},
+{
+"text": "sent",
+"start": 8.4,
+"end": 8.56
+},
+{
+"text": "to",
+"start": 8.64,
+"end": 8.72
+},
+{
+"text": "run",
+"start": 8.84,
+"end": 8.96
+},
+{
+"text": "back",
+"start": 9.04,
+"end": 9.28
+},
+{
+"text": "and",
+"start": 9.36,
+"end": 9.44
+},
+{
+"text": "forth",
+"start": 9.52,
+"end": 9.76
+},
+{
+"text": "across",
+"start": 9.84,
+"end": 10.16
+},
+{
+"text": "the",
+"start": 10.24,
+"end": 10.32
+},
+{
+"text": "deck.",
+"start": 10.48,
+"end": 10.72
+},
+{
+"text": "The",
+"start": 11.12,
+"end": 11.2
+},
+{
+"text": "ship",
+"start": 11.28,
+"end": 11.52
+},
+{
+"text": "rolls.",
+"start": 11.68,
+"end": 12.4
+},
+{
+"text": "Alarmingly.",
+"start": 12.56,
+"end": 13.64
+},
+{
+"text": "The",
+"start": 13.84,
+"end": 13.92
+},
+{
+"text": "admiral,",
+"start": 14.0,
+"end": 14.56
+},
+{
+"text": "Klas",
+"start": 14.6,
+"end": 14.88
+},
+{
+"text": "Fleming,",
+"start": 14.96,
+"end": 15.52
+},
+{
+"text": "stops",
+"start": 15.6,
+"end": 15.92
+},
+{
+"text": "the",
+"start": 16.0,
+"end": 16.08
+},
+{
+"text": "test.",
+"start": 16.28,
+"end": 16.68
+},
+{
+"text": "And",
+"start": 16.88,
+"end": 17.04
+},
+{
+"text": "all",
+"start": 17.12,
+"end": 17.28
+},
+{
+"text": "this",
+"start": 17.36,
+"end": 17.52
+},
+{
+"text": "time,",
+"start": 17.6,
+"end": 18.08
+},
+{
+"text": "the",
+"start": 18.16,
+"end": 18.24
+},
+{
+"text": "king",
+"start": 18.32,
+"end": 18.56
+},
+{
+"text": "is",
+"start": 18.64,
+"end": 18.88
+},
+{
+"text": "pressing",
+"start": 19.04,
+"end": 19.36
+},
+{
+"text": "to",
+"start": 19.4,
+"end": 19.44
+},
+{
+"text": "get",
+"start": 19.52,
+"end": 19.6
+},
+{
+"text": "his",
+"start": 19.72,
+"end": 19.84
+},
+{
+"text": "ship",
+"start": 19.96,
+"end": 20.08
+},
+{
+"text": "to",
+"start": 20.16,
+"end": 20.24
+},
+{
+"text": "sea.",
+"start": 20.32,
+"end": 20.88
+},
+{
+"text": "That",
+"start": 21.0,
+"end": 21.12
+},
+{
+"text": "pressure",
+"start": 21.36,
+"end": 21.6
+},
+{
+"text": "is",
+"start": 21.68,
+"end": 21.84
+},
+{
+"text": "documented.",
+"start": 22.12,
+"end": 22.88
+},
+{
+"text": "His",
+"start": 23.0,
+"end": 23.12
+},
+{
+"text": "part",
+"start": 23.2,
+"end": 23.36
+},
+{
+"text": "in",
+"start": 23.44,
+"end": 23.52
+},
+{
+"text": "the",
+"start": 23.56,
+"end": 23.6
+},
+{
+"text": "design",
+"start": 23.88,
+"end": 24.16
+},
+{
+"text": "is",
+"start": 24.24,
+"end": 24.32
+},
+{
+"text": "still",
+"start": 24.48,
+"end": 24.64
+},
+{
+"text": "disputed,",
+"start": 24.76,
+"end": 25.44
+},
+{
+"text": "so",
+"start": 25.52,
+"end": 25.84
+},
+{
+"text": "here",
+"start": 25.92,
+"end": 26.08
+},
+{
+"text": "we",
+"start": 26.16,
+"end": 26.24
+},
+{
+"text": "say",
+"start": 26.32,
+"end": 26.56
+},
+{
+"text": "only",
+"start": 26.64,
+"end": 26.88
+},
+{
+"text": "this:",
+"start": 26.96,
+"end": 27.6
+},
+{
+"text": "the",
+"start": 27.68,
+"end": 27.76
+},
+{
+"text": "pressure",
+"start": 27.84,
+"end": 28.16
+},
+{
+"text": "to",
+"start": 28.24,
+"end": 28.4
+},
+{
+"text": "sail",
+"start": 28.44,
+"end": 28.88
+},
+{
+"text": "was",
+"start": 28.96,
+"end": 29.2
+},
+{
+"text": "heavy.",
+"start": 29.28,
+"end": 29.92
+}
+]
