@@ -15,13 +15,14 @@ def env(t0, t1, fi=0.5, fo=0.5):
 # voice
 raw = subprocess.run(['ffmpeg','-v','error','-i','voice.mp3','-ac','1','-ar',str(SR),'-f','f32le','-'], capture_output=True).stdout
 voice = np.zeros(n); v = np.frombuffer(raw, dtype=np.float32)[:n]; voice[:len(v)] = v
-# music: slow minor drone pad
-music = sum(np.sin(2*np.pi*f*t + p) * a for f, p, a in ((55,0,1),(82.4,1,.6),(110,2,.5),(130.8,0.5,.35)))
-music *= 0.6 + 0.4*np.sin(2*np.pi*0.12*t); music = lp(music, 400) * env(0, DUR, 2.0, 1.5) * 0.10
+# music: story-matched score bed (shared score.py); chapter 1 starts at film second 22.4
+import sys; sys.path.insert(0, os.path.abspath('../..'))
+from score import bed
+music = bed(22.4, DUR, SR) * 0.40
 # ambience: harbour water everywhere; wind over the open water for the red-route shot (2) and the fleet (3)
 water = lp(rng.standard_normal(n), 300) * (0.7 + 0.3*np.sin(2*np.pi*0.2*t)); water *= 0.9 / (np.abs(water).max())
 wind = lp(rng.standard_normal(n), 1500) - lp(rng.standard_normal(n), 200); wind *= (0.6 + 0.4*np.sin(2*np.pi*0.35*t)); wind *= 0.9 / np.abs(wind).max()
-amb = water*0.18*env(0, DUR, 1, 1) + wind*0.12*env(SHOTS[1][0], SHOTS[2][1], 0.4, 0.6)
+amb = water*0.045*env(0, DUR, 1.5, 1.5) + wind*0.05*env(SHOTS[1][0], SHOTS[2][1], 0.4, 0.6)
 # shipyard: soft knocks of wood while the keel is laid and the oak is carried in (shots 7-9)
 for k in range(14):
     i0 = int((SHOTS[6][0]+0.3+k*0.55)*SR); m = int(0.12*SR)
