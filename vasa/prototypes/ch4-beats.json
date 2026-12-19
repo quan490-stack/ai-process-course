@@ -1,0 +1,8 @@
+{"title": "4 | THE TEST",
+ "beats": [
+  {"at": "Two", "tag": "THE DESIGN", "text": "TWO GUN DECKS", "sub": "weight up high", "dur": 3.0},
+  {"at": "thirty", "tag": "THE STABILITY TEST", "text": "30 MEN", "sub": "run side to side across the deck", "dur": 3.0},
+  {"at": "rolls", "tag": "THE RESULT", "text": "THE SHIP ROLLS", "sub": "alarmingly", "accent": true, "dur": 2.6},
+  {"at": "admiral", "tag": "THE DECISION", "text": "THE TEST IS STOPPED", "sub": "by Admiral Klas Fleming", "dur": 3.0},
+  {"at": "king", "tag": "THE PRESSURE", "text": "THE KING WANTS IT AT SEA", "sub": "pressure to sail: documented", "accent": true, "dur": 3.4}
+ ]}
