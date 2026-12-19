@@ -18,7 +18,7 @@ music *= 0.6 + 0.4*np.sin(2*np.pi*0.12*t); music = lp(music, 400) * env(0, DUR, 
 # ambience: harbour water (everywhere) + wind over the lantern field (11.5-15.2s)
 water = lp(rng.standard_normal(n), 300) * (0.7 + 0.3*np.sin(2*np.pi*0.2*t)); water *= 0.9 / (np.abs(water).max())
 wind = lp(rng.standard_normal(n), 1500) - lp(rng.standard_normal(n), 200); wind *= (0.6 + 0.4*np.sin(2*np.pi*0.35*t)); wind *= 0.9 / np.abs(wind).max()
-amb = water*0.18*env(0, DUR, 1, 1) + wind*0.12*env(11.4, 15.3, 0.4, 0.6)
+amb = water*0.045*env(0, DUR, 1.5, 1.5) + wind*0.05*env(11.4, 15.3, 0.4, 0.6)   # kept well under the voice and music
 # hits: a thud on every cut; bigger on the cannon cut, the roll, and the sink
 def thud(t0, g=1.0, f=55, d=0.5, noise=0.0):
     i0 = int(t0*SR); m = n - i0; tt = np.arange(m)/SR; e = np.exp(-tt/d*4)
