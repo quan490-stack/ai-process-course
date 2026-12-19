@@ -1,5 +1,7 @@
 """Chapter 7 mix: voice, music drone, ambience, a hit on every cut, ducking under the voice."""
-import numpy as np, subprocess, wave, json, os
+import numpy as np, subprocess, wave, json, os, sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
+from score import bed
 from scipy.signal import lfilter
 HERE = os.path.dirname(os.path.abspath(__file__))
 SR = 44100; DUR = 42.4
@@ -15,17 +17,14 @@ def env(t0, t1, fi=0.5, fo=0.5):
     e[i0:i1] = 1; k = int(fi*SR); e[i0:i0+k] *= np.linspace(0, 1, min(k, i1-i0)); k = int(fo*SR); e[i1-k:i1] *= np.linspace(1, 0, k); return e
 raw = subprocess.run(['ffmpeg','-v','error','-i',os.path.join(HERE,'voice.mp3'),'-ac','1','-ar',str(SR),'-f','f32le','-'], capture_output=True).stdout
 voice = np.zeros(n); v = np.frombuffer(raw, dtype=np.float32)[:n]; voice[:len(v)] = v
-# music: slow minor drone pad, brightening as the hull is lifted
-music = sum(np.sin(2*np.pi*f*t + p) * a for f, p, a in ((55,0,1),(82.4,1,.6),(110,2,.5),(130.8,0.5,.35)))
-music *= 0.6 + 0.4*np.sin(2*np.pi*0.12*t)
-lift = sum(np.sin(2*np.pi*f*t) * a for f, a in ((164.8,.3),(220,.25),(329.6,.15))) * env(wi('And'), DUR, 5.0, 1.5)
-music = (lp(music, 400) + lp(lift, 900)) * env(0, DUR, 2.0, 1.5) * 0.10
+# music: story-matched score bed for this chapter (film start 344.4 s), shared score.py
+music = bed(344.4, DUR, SR) * 0.40
 # ambience: harbour water everywhere; deep underwater rumble while it lies in the mud (10.9-14.7 and 29.5-33.1)
 water = lp(rng.standard_normal(n), 300) * (0.7 + 0.3*np.sin(2*np.pi*0.2*t)); water *= 0.9 / np.abs(water).max()
 rumble = lp(rng.standard_normal(n), 90); rumble *= 0.9 / np.abs(rumble).max()
 creak = lp(rng.standard_normal(n), 1200) - lp(rng.standard_normal(n), 300); creak *= (0.5 + 0.5*np.sin(2*np.pi*0.9*t)**2); creak *= 0.9/np.abs(creak).max()
-amb = (water*0.16*env(0, DUR, 1, 1) + rumble*0.35*(env(CUTS[3], CUTS[4], .5, .5) + env(CUTS[7], CUTS[8], .5, .5))
-       + creak*0.10*env(CUTS[8], CUTS[9], 1.5, 0.6))
+amb = (water*0.045*env(0, DUR, 1, 1) + rumble*0.10*(env(CUTS[3], CUTS[4], .5, .5) + env(CUTS[7], CUTS[8], .5, .5))
+       + creak*0.05*env(CUTS[8], CUTS[9], 1.5, 0.6))
 # hits: a thud on every cut; a bright ping + big thud when the red line reaches the wreck on "confirmed"
 def thud(t0, g=1.0, f=55, d=0.5, noise=0.0):
     i0 = int(t0*SR); m = n - i0; tt = np.arange(m)/SR; e = np.exp(-tt/d*4)
