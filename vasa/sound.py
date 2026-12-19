@@ -13,12 +13,13 @@ def env(t0, t1, fi=0.5, fo=0.5):
 raw = subprocess.run(['ffmpeg','-v','error','-i','voice.mp3','-ac','1','-ar',str(SR),'-f','f32le','-'], capture_output=True).stdout
 voice = np.zeros(n); v = np.frombuffer(raw, dtype=np.float32)[:n]; voice[:len(v)] = v
 # music: slow minor drone pad
-music = sum(np.sin(2*np.pi*f*t + p) * a for f, p, a in ((55,0,1),(82.4,1,.6),(110,2,.5),(130.8,0.5,.35)))
-music *= 0.6 + 0.4*np.sin(2*np.pi*0.12*t); music = lp(music, 400) * env(0, DUR, 2.0, 1.5) * 0.10
+import os, sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from score import bed
+music = bed(0.0, DUR, SR) * 0.40   # story-matched score (piece A for the opening), ducked under the voice below
 # ambience: harbour water (everywhere) + wind over the lantern field (11.5-15.2s)
 water = lp(rng.standard_normal(n), 300) * (0.7 + 0.3*np.sin(2*np.pi*0.2*t)); water *= 0.9 / (np.abs(water).max())
 wind = lp(rng.standard_normal(n), 1500) - lp(rng.standard_normal(n), 200); wind *= (0.6 + 0.4*np.sin(2*np.pi*0.35*t)); wind *= 0.9 / np.abs(wind).max()
-amb = water*0.18*env(0, DUR, 1, 1) + wind*0.12*env(11.4, 15.3, 0.4, 0.6)
+amb = water*0.045*env(0, DUR, 1.5, 1.5) + wind*0.05*env(11.4, 15.3, 0.4, 0.6)   # kept well under the voice and music
 # hits: a thud on every cut; bigger on the cannon cut, the roll, and the sink
 def thud(t0, g=1.0, f=55, d=0.5, noise=0.0):
     i0 = int(t0*SR); m = n - i0; tt = np.arange(m)/SR; e = np.exp(-tt/d*4)
