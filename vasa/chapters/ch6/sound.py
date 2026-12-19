@@ -1,6 +1,8 @@
 """Chapter 6 four-layer mix: voice, music, ambience per place, hits on every cut. Everything ducks under the voice."""
-import numpy as np, subprocess, wave, json, os
+import numpy as np, subprocess, wave, json, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(HERE, '..', '..'))
+from score import bed
 WORDS = json.load(open(os.path.join(HERE, 'words.json'))); SH = json.load(open(os.path.join(HERE, 'out', 'shots.json')))
 CUTS = [a for a, b in SH]; ROOM = {1, 3, 5, 6, 7}  # shot numbers set in the council room
 SR = 44100; DUR = round(WORDS[-1]['end'] + 3.3, 2)
@@ -15,15 +17,14 @@ def env(t0, t1, fi=0.5, fo=0.5):
 # voice
 raw = subprocess.run(['ffmpeg','-v','error','-i',os.path.join(HERE, 'voice.mp3'),'-ac','1','-ar',str(SR),'-f','f32le','-'], capture_output=True).stdout
 voice = np.zeros(n); v = np.frombuffer(raw, dtype=np.float32)[:n]; voice[:len(v)] = v
-# music: slow minor drone pad
-music = sum(np.sin(2*np.pi*f*t + p) * a for f, p, a in ((55,0,1),(82.4,1,.6),(110,2,.5),(130.8,0.5,.35)))
-music *= 0.6 + 0.4*np.sin(2*np.pi*0.12*t); music = lp(music, 400) * env(0, DUR, 2.0, 1.5) * 0.10
+# music: story-matched score bed (ch6 starts at film second 288.0)
+music = bed(288.0, DUR, SR) * 0.40
 # ambience: harbour water in the ship shots, a low room tone + faint wind in the council room
 water = lp(rng.standard_normal(n), 300) * (0.7 + 0.3*np.sin(2*np.pi*0.2*t)); water *= 0.9 / (np.abs(water).max())
 room = lp(rng.standard_normal(n), 120) * (0.8 + 0.2*np.sin(2*np.pi*0.1*t)); room *= 0.9 / np.abs(room).max()
 amb = np.zeros(n)
 for i, (a, b) in enumerate(SH):
-    amb += (room*0.20 if (i+1) in ROOM else water*0.18) * env(a, b+0.04, 0.3, 0.3)
+    amb += (room*0.05 if (i+1) in ROOM else water*0.045) * env(a, b+0.04, 0.3, 0.3)
 # hits: a thud on every cut; heavier at the blame line, the "nobody punished" beat and the ignored warning
 def thud(t0, g=1.0, f=55, d=0.5, noise=0.0):
     i0 = int(t0*SR); m = n - i0; tt = np.arange(m)/SR; e = np.exp(-tt/d*4)
