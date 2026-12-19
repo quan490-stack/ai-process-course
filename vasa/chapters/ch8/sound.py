@@ -1,5 +1,7 @@
 """Chapter 8 mix: voice, music drone, ambience, hits on every cut, everything ducks under the voice."""
-import numpy as np, subprocess, wave, json, os
+import numpy as np, subprocess, wave, json, os, sys
+sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')))
+from score import bed
 from scipy.signal import lfilter
 HERE = os.path.dirname(os.path.abspath(__file__)); os.chdir(HERE)
 SR = 44100; OFF = 2.0
@@ -18,14 +20,12 @@ cuts = [wt('more'), wt('so'), wt('treatment'), wt('on'), wt('ship'), wt('so', 1)
 # voice (starts OFF s in)
 raw = subprocess.run(['ffmpeg','-v','error','-i','voice.mp3','-ac','1','-ar',str(SR),'-f','f32le','-'], capture_output=True).stdout
 voice = np.zeros(n); v = np.frombuffer(raw, dtype=np.float32); i0 = int(OFF*SR); m = min(len(v), n-i0); voice[i0:i0+m] = v[:m]
-# music: slow minor drone, a little warmer (major third) once the museum opens
-music = sum(np.sin(2*np.pi*f*t + p) * a for f, p, a in ((55,0,1),(82.4,1,.6),(110,2,.5),(130.8,0.5,.35)))
-music += 0.35*np.sin(2*np.pi*164.8*t) * env(cuts[3], DUR, 3.0, 4.0)
-music *= 0.6 + 0.4*np.sin(2*np.pi*0.12*t); music = lp(music, 400) * env(0, DUR, 2.0, 4.0) * 0.10
+# music: story-matched score (shared bed), chapter 8 starts at film second 386.8; ducked under the voice below
+music = bed(386.8, DUR, SR) * 0.40
 # ambience: harbour water throughout; a soft hall room-tone from the museum opening
 water = lp(rng.standard_normal(n), 300) * (0.7 + 0.3*np.sin(2*np.pi*0.2*t)); water *= 0.9/np.abs(water).max()
 hall = lp(rng.standard_normal(n), 700) - lp(rng.standard_normal(n), 120); hall *= 0.9/np.abs(hall).max()
-amb = water*0.18*env(0, DUR, 1, 3) + hall*0.07*env(cuts[3], DUR, 1.5, 4.0)
+amb = water*0.045*env(0, DUR, 1, 3) + hall*0.05*env(cuts[3], DUR, 1.5, 4.0)
 # hits: a thud on every cut; heavier on the museum opening and on the red line
 def thud(t0, g=1.0, f=55, d=0.5, noise=0.0):
     i0 = int(t0*SR); m = n - i0; tt = np.arange(m)/SR; e = np.exp(-tt/d*4)
