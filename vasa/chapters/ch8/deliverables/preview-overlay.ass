@@ -1,0 +1,49 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 640
+PlayResY: 360
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Inter,18,&H00FFFFFF,&H000000FF,&H99000000,&H66000000,0,0,0,0,100,100,0,0,3,2,0,2,32,32,41,1
+Style: Card,Inter Display,41,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,1,0,1,2,1,7,32,32,32,1
+Style: CardRed,Inter Display,41,&H0B0BFF&,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,1,0,1,2,1,7,32,32,32,1
+Style: Tag,Inter,14,&H0B0BFF&,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,4,0,1,1,0,7,32,32,19,1
+Style: Sub,Inter,20,&H00DDDDDD,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,0,7,32,32,82,1
+Style: Title,Inter Display,32,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,6,0,1,2,0,5,32,32,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.15,0:00:02.30,Title,,0,0,0,,{\fad(300,500)}8 | SAVING THE WOOD
+Dialogue: 0,0:00:02.00,0:00:05.47,Cap,,0,0,0,,After the raising, the real danger began.
+Dialogue: 0,0:00:05.36,0:00:08.43,Cap,,0,0,0,,More than three centuries underwater had soaked
+Dialogue: 0,0:00:08.16,0:00:09.59,Cap,,0,0,0,,the oak through.
+Dialogue: 0,0:00:09.44,0:00:11.71,Cap,,0,0,0,,Left to dry, it could crack.
+Dialogue: 0,0:00:11.76,0:00:14.19,Cap,,0,0,0,,So the water was slowly replaced with
+Dialogue: 0,0:00:13.92,0:00:17.51,Cap,,0,0,0,,polyethylene glycol, a wax-like preservative.
+Dialogue: 0,0:00:17.36,0:00:19.87,Cap,,0,0,0,,The treatment took more than a decade.
+Dialogue: 0,0:00:20.00,0:00:22.83,Cap,,0,0,0,,On the fifteenth of June, nineteen ninety,
+Dialogue: 0,0:00:22.52,0:00:25.19,Cap,,0,0,0,,the Vasa Museum opened its doors.
+Dialogue: 0,0:00:25.04,0:00:27.15,Cap,,0,0,0,,The ship that failed on its first
+Dialogue: 0,0:00:26.88,0:00:29.79,Cap,,0,0,0,,voyage is now the best-preserved ship of
+Dialogue: 0,0:00:29.52,0:00:30.71,Cap,,0,0,0,,its age.
+Dialogue: 0,0:00:30.64,0:00:32.87,Cap,,0,0,0,,So, what went wrong?
+Dialogue: 0,0:00:32.80,0:00:34.11,Cap,,0,0,0,,Now you know.
+Dialogue: 1,0:00:07.76,0:00:10.76,Tag,,0,0,0,,{\fad(200,300)}THE PROBLEM
+Dialogue: 1,0:00:07.76,0:00:10.76,Card,,0,0,0,,{\fad(200,300)}WATERLOGGED OAK
+Dialogue: 1,0:00:07.76,0:00:10.76,Sub,,0,0,0,,{\fad(200,300)}more than three centuries underwater; left to dry, it could crack
+Dialogue: 1,0:00:13.92,0:00:17.32,Tag,,0,0,0,,{\fad(200,300)}THE TREATMENT
+Dialogue: 1,0:00:13.92,0:00:17.32,Card,,0,0,0,,{\fad(200,300)}PEG REPLACES THE WATER
+Dialogue: 1,0:00:13.92,0:00:17.32,Sub,,0,0,0,,{\fad(200,300)}polyethylene glycol, a wax-like preservative
+Dialogue: 1,0:00:18.00,0:00:20.20,Tag,,0,0,0,,{\fad(200,300)}THE WAIT
+Dialogue: 1,0:00:18.00,0:00:20.20,Card,,0,0,0,,{\fad(200,300)}MORE THAN A DECADE
+Dialogue: 1,0:00:18.00,0:00:20.20,Sub,,0,0,0,,{\fad(200,300)}of treatment
+Dialogue: 1,0:00:20.28,0:00:24.08,Tag,,0,0,0,,{\fad(200,300)}THE MUSEUM OPENS
+Dialogue: 1,0:00:20.28,0:00:24.08,Card,,0,0,0,,{\fad(200,300)}15 JUNE 1990
+Dialogue: 1,0:00:20.28,0:00:24.08,Sub,,0,0,0,,{\fad(200,300)}the Vasa Museum opens its doors
+Dialogue: 1,0:00:28.24,0:00:30.84,Tag,,0,0,0,,{\fad(200,300)}THE RESULT
+Dialogue: 1,0:00:28.24,0:00:30.84,Card,,0,0,0,,{\fad(200,300)}BEST-PRESERVED
+Dialogue: 1,0:00:28.24,0:00:30.84,Sub,,0,0,0,,{\fad(200,300)}ship of its age
+Dialogue: 1,0:00:31.84,0:00:34.24,Tag,,0,0,0,,{\fad(200,300)}THE QUESTION
+Dialogue: 1,0:00:31.84,0:00:34.24,CardRed,,0,0,0,,{\fad(200,300)}WHAT WENT WRONG?
