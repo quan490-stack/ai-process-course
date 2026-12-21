@@ -1,0 +1,10 @@
+{"title": "6 | THE INQUIRY",
+ "beats": [
+  {"at": "inquiry", "tag": "THE INQUIRY", "text": "PRIVY COUNCIL", "sub": "weeks after the sinking", "dur": 2.8},
+  {"at": "Jacobsson", "tag": "THE BUILDERS", "text": "THE DEFENCE", "sub": "built to dimensions the king approved", "dur": 3.0},
+  {"at": "Hybertsson", "tag": "THE DESIGNER", "text": "HENRIK HYBERTSSON", "sub": "already dead: blame drifts to him", "accent": true, "dur": 3.0},
+  {"at": "punished", "tag": "THE OUTCOME", "text": "NOBODY PUNISHED", "sub": "a design flaw, not one culprit", "dur": 3.0},
+  {"at": "tall", "tag": "THE FLAW", "text": "TOP-HEAVY", "sub": "too tall and heavy above the waterline", "dur": 2.6},
+  {"at": "ballast", "tag": "THE FLAW", "text": "TOO LITTLE BALLAST", "sub": "not enough weight down low", "dur": 2.6},
+  {"at": "ignored", "tag": "THE WARNING", "text": "TEST IGNORED", "sub": "the stability test before launch", "dur": 3.0}
+ ]}

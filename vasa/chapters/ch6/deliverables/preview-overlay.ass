@@ -1,0 +1,66 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 640
+PlayResY: 360
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Inter,18,&H00FFFFFF,&H000000FF,&H99000000,&H66000000,0,0,0,0,100,100,0,0,3,2,0,2,32,32,41,1
+Style: Card,Inter Display,41,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,1,0,1,2,1,7,32,32,32,1
+Style: CardRed,Inter Display,41,&H0B0BFF&,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,1,0,1,2,1,7,32,32,32,1
+Style: Tag,Inter,14,&H0B0BFF&,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,4,0,1,1,0,7,32,32,19,1
+Style: Sub,Inter,20,&H00DDDDDD,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,0,7,32,32,82,1
+Style: Title,Inter Display,32,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,6,0,1,2,0,5,32,32,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.15,0:00:02.30,Title,,0,0,0,,{\fad(300,500)}6 | THE INQUIRY
+Dialogue: 0,0:00:00.00,0:00:03.07,Cap,,0,0,0,,Within weeks, the Swedish Privy Council held
+Dialogue: 0,0:00:02.80,0:00:04.07,Cap,,0,0,0,,an inquiry.
+Dialogue: 0,0:00:04.00,0:00:06.19,Cap,,0,0,0,,Someone had to answer for the loss
+Dialogue: 0,0:00:05.92,0:00:08.03,Cap,,0,0,0,,of the king's ship, and the council
+Dialogue: 0,0:00:07.76,0:00:09.99,Cap,,0,0,0,,questioned the men who had built her.
+Dialogue: 0,0:00:09.92,0:00:12.91,Cap,,0,0,0,,The builders, Hein Jacobsson and Arendt de
+Dialogue: 0,0:00:12.64,0:00:15.19,Cap,,0,0,0,,Groote, had their defence ready.
+Dialogue: 0,0:00:15.04,0:00:17.23,Cap,,0,0,0,,The ship, they said, was built to
+Dialogue: 0,0:00:16.96,0:00:20.03,Cap,,0,0,0,,the dimensions the king himself had approved.
+Dialogue: 0,0:00:19.92,0:00:22.91,Cap,,0,0,0,,So attention turned to the designer, Henrik
+Dialogue: 0,0:00:22.64,0:00:23.87,Cap,,0,0,0,,Hybertsson.
+Dialogue: 0,0:00:23.76,0:00:25.87,Cap,,0,0,0,,He was already dead, and could not
+Dialogue: 0,0:00:25.60,0:00:26.67,Cap,,0,0,0,,answer back.
+Dialogue: 0,0:00:26.72,0:00:29.63,Cap,,0,0,0,,Blame drifted towards him, because it was
+Dialogue: 0,0:00:29.36,0:00:30.27,Cap,,0,0,0,,convenient.
+Dialogue: 0,0:00:30.48,0:00:33.11,Cap,,0,0,0,,In the end, nobody was punished.
+Dialogue: 0,0:00:32.96,0:00:35.15,Cap,,0,0,0,,But the evidence points to a design
+Dialogue: 0,0:00:34.88,0:00:37.43,Cap,,0,0,0,,flaw, not a single culprit.
+Dialogue: 0,0:00:37.28,0:00:39.47,Cap,,0,0,0,,The ship was too tall and too
+Dialogue: 0,0:00:39.20,0:00:41.23,Cap,,0,0,0,,heavy above the waterline.
+Dialogue: 0,0:00:40.96,0:00:43.39,Cap,,0,0,0,,It carried too little ballast to balance
+Dialogue: 0,0:00:43.16,0:00:44.27,Cap,,0,0,0,,that weight.
+Dialogue: 0,0:00:43.96,0:00:46.27,Cap,,0,0,0,,And a stability test, held before the
+Dialogue: 0,0:00:46.00,0:00:48.91,Cap,,0,0,0,,launch, had already shown the danger.
+Dialogue: 0,0:00:48.60,0:00:50.11,Cap,,0,0,0,,It was ignored.
+Dialogue: 0,0:00:49.84,0:00:52.75,Cap,,0,0,0,,A top-heavy ship, and a warning nobody
+Dialogue: 0,0:00:52.48,0:00:53.47,Cap,,0,0,0,,heeded.
+Dialogue: 1,0:00:02.96,0:00:05.76,Tag,,0,0,0,,{\fad(200,300)}THE INQUIRY
+Dialogue: 1,0:00:02.96,0:00:05.76,Card,,0,0,0,,{\fad(200,300)}PRIVY COUNCIL
+Dialogue: 1,0:00:02.96,0:00:05.76,Sub,,0,0,0,,{\fad(200,300)}weeks after the sinking
+Dialogue: 1,0:00:11.12,0:00:14.12,Tag,,0,0,0,,{\fad(200,300)}THE BUILDERS
+Dialogue: 1,0:00:11.12,0:00:14.12,Card,,0,0,0,,{\fad(200,300)}THE DEFENCE
+Dialogue: 1,0:00:11.12,0:00:14.12,Sub,,0,0,0,,{\fad(200,300)}built to dimensions the king approved
+Dialogue: 1,0:00:22.64,0:00:25.64,Tag,,0,0,0,,{\fad(200,300)}THE DESIGNER
+Dialogue: 1,0:00:22.64,0:00:25.64,CardRed,,0,0,0,,{\fad(200,300)}HENRIK HYBERTSSON
+Dialogue: 1,0:00:22.64,0:00:25.64,Sub,,0,0,0,,{\fad(200,300)}already dead: blame drifts to him
+Dialogue: 1,0:00:32.08,0:00:35.08,Tag,,0,0,0,,{\fad(200,300)}THE OUTCOME
+Dialogue: 1,0:00:32.08,0:00:35.08,Card,,0,0,0,,{\fad(200,300)}NOBODY PUNISHED
+Dialogue: 1,0:00:32.08,0:00:35.08,Sub,,0,0,0,,{\fad(200,300)}a design flaw, not one culprit
+Dialogue: 1,0:00:38.28,0:00:40.88,Tag,,0,0,0,,{\fad(200,300)}THE FLAW
+Dialogue: 1,0:00:38.28,0:00:40.88,Card,,0,0,0,,{\fad(200,300)}TOP-HEAVY
+Dialogue: 1,0:00:38.28,0:00:40.88,Sub,,0,0,0,,{\fad(200,300)}too tall and heavy above the waterline
+Dialogue: 1,0:00:42.00,0:00:44.60,Tag,,0,0,0,,{\fad(200,300)}THE FLAW
+Dialogue: 1,0:00:42.00,0:00:44.60,Card,,0,0,0,,{\fad(200,300)}TOO LITTLE BALLAST
+Dialogue: 1,0:00:42.00,0:00:44.60,Sub,,0,0,0,,{\fad(200,300)}not enough weight down low
+Dialogue: 1,0:00:48.88,0:00:51.88,Tag,,0,0,0,,{\fad(200,300)}THE WARNING
+Dialogue: 1,0:00:48.88,0:00:51.88,Card,,0,0,0,,{\fad(200,300)}TEST IGNORED
+Dialogue: 1,0:00:48.88,0:00:51.88,Sub,,0,0,0,,{\fad(200,300)}the stability test before launch
