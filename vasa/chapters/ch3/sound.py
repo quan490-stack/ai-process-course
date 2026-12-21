@@ -1,5 +1,7 @@
 """Chapter 3 four-layer mix: voice, music, ambience per place, hits on every cut. Everything ducks under the voice."""
-import numpy as np, subprocess, wave
+import numpy as np, subprocess, wave, os, sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')); sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from score import bed
 from shots_words import CUTS, WORDS, END
 SR = 44100; DUR = END
 n = int(SR*DUR)+1; t = np.arange(n)/SR
@@ -13,14 +15,14 @@ def env(t0, t1, fi=0.5, fo=0.5):
 # voice
 raw = subprocess.run(['ffmpeg','-v','error','-i','voice.mp3','-ac','1','-ar',str(SR),'-f','f32le','-'], capture_output=True).stdout
 voice = np.zeros(n); v = np.frombuffer(raw, dtype=np.float32)[:n]; voice[:len(v)] = v
-# music: slow minor drone pad
-music = sum(np.sin(2*np.pi*f*t + p) * a for f, p, a in ((55,0,1),(82.4,1,.6),(110,2,.5),(130.8,0.5,.35)))
-music *= 0.6 + 0.4*np.sin(2*np.pi*0.12*t); music = lp(music, 400) * env(0, DUR, 2.0, 1.5) * 0.10
+# music: story-matched score (piece B, tension), chapter 3 starts at film second 143.7; ducked under the voice below
+music = bed(143.7, DUR, SR)[:n] * 0.40
+music = np.pad(music, (0, n-len(music)))
 # ambience: harbour water everywhere, creaking low wood tone swelling with the lean (34-40.7s, 49-53s)
 water = lp(rng.standard_normal(n), 300) * (0.7 + 0.3*np.sin(2*np.pi*0.2*t)); water *= 0.9 / (np.abs(water).max())
 wind = lp(rng.standard_normal(n), 1500) - lp(rng.standard_normal(n), 200); wind *= (0.6 + 0.4*np.sin(2*np.pi*0.35*t)); wind *= 0.9 / np.abs(wind).max()
 creak = np.sin(2*np.pi*(95 + 12*np.sin(2*np.pi*0.7*t))*t) * (0.5 + 0.5*np.sin(2*np.pi*1.3*t)); creak = lp(creak, 400)
-amb = water*0.18*env(0, DUR, 1, 1) + wind*0.12*env(34.0, 40.8, 0.8, 0.6) + creak*0.05*(env(18, 19.2, .3, .3) + env(35, 40.7, .8, .5) + env(49, 53, .5, .5))
+amb = water*0.045*env(0, DUR, 1.5, 1.5) + wind*0.05*env(34.0, 40.8, 0.8, 0.6) + creak*0.02*(env(18, 19.2, .3, .3) + env(35, 40.7, .8, .5) + env(49, 53, .5, .5))
 # hits: a thud on every cut; heavier on "two", the 64, the lean, "far too little"
 def thud(t0, g=1.0, f=55, d=0.5, noise=0.0):
     i0 = int(t0*SR); m = n - i0; tt = np.arange(m)/SR; e = np.exp(-tt/d*4)
