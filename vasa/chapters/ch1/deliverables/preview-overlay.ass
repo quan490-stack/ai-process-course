@@ -9,7 +9,8 @@ Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour,
 Style: Cap,Inter,18,&H00FFFFFF,&H000000FF,&H99000000,&H66000000,0,0,0,0,100,100,0,0,3,2,0,2,32,32,41,1
 Style: Card,Inter Display,41,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,1,0,1,2,1,7,32,32,32,1
 Style: CardRed,Inter Display,41,&H0B0BFF&,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,1,0,1,2,1,7,32,32,32,1
-Style: Tag,Inter,14,&H0B0BFF&,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,4,0,1,1,0,7,32,32,19,1
+Style: Tag,Inter,14,&H00AAAAAA,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,4,0,1,1,0,7,32,32,19,1
+Style: TagRed,Inter,14,&H0B0BFF&,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,4,0,1,1,0,7,32,32,19,1
 Style: Sub,Inter,20,&H00DDDDDD,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,0,7,32,32,82,1
 Style: Title,Inter Display,32,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,6,0,1,2,0,5,32,32,0,1
 
@@ -17,32 +18,32 @@ Style: Title,Inter Display,32,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Dialogue: 2,0:00:00.15,0:00:02.30,Title,,0,0,0,,{\fad(300,500)}1 | THE KING'S SHIP
 Dialogue: 0,0:00:00.00,0:00:02.19,Cap,,0,0,0,,The sixteen-twenties.
-Dialogue: 0,0:00:02.24,0:00:04.67,Cap,,0,0,0,,Sweden is a small kingdom with a
-Dialogue: 0,0:00:04.56,0:00:06.35,Cap,,0,0,0,,very large ambition.
-Dialogue: 0,0:00:06.32,0:00:09.31,Cap,,0,0,0,,King Gustavus Adolphus is at war across
-Dialogue: 0,0:00:09.04,0:00:11.39,Cap,,0,0,0,,the Baltic Sea, and he intends to
-Dialogue: 0,0:00:11.12,0:00:13.27,Cap,,0,0,0,,rule the water itself.
-Dialogue: 0,0:00:13.12,0:00:15.47,Cap,,0,0,0,,To do that, he needs a navy.
-Dialogue: 0,0:00:15.44,0:00:17.39,Cap,,0,0,0,,And he wants more than ships.
-Dialogue: 0,0:00:17.28,0:00:19.15,Cap,,0,0,0,,He wants a statement.
-Dialogue: 0,0:00:18.96,0:00:20.27,Cap,,0,0,0,,A flagship.
-Dialogue: 0,0:00:20.16,0:00:22.91,Cap,,0,0,0,,The most powerful warship in the Baltic,
-Dialogue: 0,0:00:22.84,0:00:24.43,Cap,,0,0,0,,perhaps in the world.
-Dialogue: 0,0:00:24.24,0:00:26.83,Cap,,0,0,0,,A vessel to show every enemy, and
+Dialogue: 0,0:00:02.24,0:00:04.54,Cap,,0,0,0,,Sweden is a small kingdom with a
+Dialogue: 0,0:00:04.56,0:00:06.30,Cap,,0,0,0,,very large ambition.
+Dialogue: 0,0:00:06.32,0:00:09.02,Cap,,0,0,0,,King Gustavus Adolphus is at war across
+Dialogue: 0,0:00:09.04,0:00:11.10,Cap,,0,0,0,,the Baltic Sea, and he intends to
+Dialogue: 0,0:00:11.12,0:00:13.10,Cap,,0,0,0,,rule the water itself.
+Dialogue: 0,0:00:13.12,0:00:15.42,Cap,,0,0,0,,To do that, he needs a navy.
+Dialogue: 0,0:00:15.44,0:00:17.26,Cap,,0,0,0,,And he wants more than ships.
+Dialogue: 0,0:00:17.28,0:00:18.94,Cap,,0,0,0,,He wants a statement.
+Dialogue: 0,0:00:18.96,0:00:20.14,Cap,,0,0,0,,A flagship.
+Dialogue: 0,0:00:20.16,0:00:22.82,Cap,,0,0,0,,The most powerful warship in the Baltic,
+Dialogue: 0,0:00:22.84,0:00:24.22,Cap,,0,0,0,,perhaps in the world.
+Dialogue: 0,0:00:24.24,0:00:26.54,Cap,,0,0,0,,A vessel to show every enemy, and
 Dialogue: 0,0:00:26.56,0:00:29.39,Cap,,0,0,0,,every ally, who commands this sea.
-Dialogue: 0,0:00:29.44,0:00:31.07,Cap,,0,0,0,,She will carry the name of the
+Dialogue: 0,0:00:29.44,0:00:30.86,Cap,,0,0,0,,She will carry the name of the
 Dialogue: 0,0:00:30.88,0:00:33.63,Cap,,0,0,0,,king's own dynasty: Vasa.
-Dialogue: 0,0:00:33.92,0:00:36.59,Cap,,0,0,0,,In Stockholm, at the royal shipyard, the
-Dialogue: 0,0:00:36.32,0:00:38.91,Cap,,0,0,0,,keel is laid in sixteen twenty-six.
-Dialogue: 0,0:00:38.88,0:00:41.23,Cap,,0,0,0,,Oak is cut and carried in.
-Dialogue: 0,0:00:40.96,0:00:43.55,Cap,,0,0,0,,Carvers shape a lion for the bow,
-Dialogue: 0,0:00:43.28,0:00:45.63,Cap,,0,0,0,,the Lion of the North, the king's
-Dialogue: 0,0:00:45.36,0:00:46.43,Cap,,0,0,0,,own emblem.
-Dialogue: 0,0:00:46.40,0:00:48.43,Cap,,0,0,0,,It costs a fortune.
-Dialogue: 0,0:00:48.24,0:00:51.23,Cap,,0,0,0,,Two years of work, from sixteen twenty-six
-Dialogue: 0,0:00:51.04,0:00:52.83,Cap,,0,0,0,,to sixteen twenty-eight.
-Dialogue: 0,0:00:52.52,0:00:54.75,Cap,,0,0,0,,And the king's flagship is ready for
-Dialogue: 0,0:00:54.48,0:00:55.63,Cap,,0,0,0,,the sea.
+Dialogue: 0,0:00:33.92,0:00:36.30,Cap,,0,0,0,,In Stockholm, at the royal shipyard, the
+Dialogue: 0,0:00:36.32,0:00:38.86,Cap,,0,0,0,,keel is laid in sixteen twenty-six.
+Dialogue: 0,0:00:38.88,0:00:40.94,Cap,,0,0,0,,Oak is cut and carried in.
+Dialogue: 0,0:00:40.96,0:00:43.26,Cap,,0,0,0,,Carvers shape a lion for the bow,
+Dialogue: 0,0:00:43.28,0:00:45.34,Cap,,0,0,0,,the Lion of the North, the king's
+Dialogue: 0,0:00:45.36,0:00:46.38,Cap,,0,0,0,,own emblem.
+Dialogue: 0,0:00:46.40,0:00:48.22,Cap,,0,0,0,,It costs a fortune.
+Dialogue: 0,0:00:48.24,0:00:51.02,Cap,,0,0,0,,Two years of work, from sixteen twenty-six
+Dialogue: 0,0:00:51.04,0:00:52.50,Cap,,0,0,0,,to sixteen twenty-eight.
+Dialogue: 0,0:00:52.52,0:00:54.46,Cap,,0,0,0,,And the king's flagship is ready for
+Dialogue: 0,0:00:54.48,0:00:55.34,Cap,,0,0,0,,the sea.
 Dialogue: 0,0:00:55.36,0:00:57.71,Cap,,0,0,0,,She is built to be remembered.
 Dialogue: 1,0:00:02.24,0:00:05.64,Tag,,0,0,0,,{\fad(200,300)}SWEDEN, THE 1620s
 Dialogue: 1,0:00:02.24,0:00:05.64,Card,,0,0,0,,{\fad(200,300)}A SMALL KINGDOM
@@ -59,7 +60,7 @@ Dialogue: 1,0:00:19.20,0:00:24.20,Sub,,0,0,0,,{\fad(200,300)}meant to be the Bal
 Dialogue: 1,0:00:38.88,0:00:43.08,Tag,,0,0,0,,{\fad(200,300)}THE BUILD
 Dialogue: 1,0:00:38.88,0:00:43.08,Card,,0,0,0,,{\fad(200,300)}OAK AND A LION
 Dialogue: 1,0:00:38.88,0:00:43.08,Sub,,0,0,0,,{\fad(200,300)}the Lion of the North, the king's emblem
-Dialogue: 1,0:00:47.44,0:00:48.74,Tag,,0,0,0,,{\fad(200,300)}THE COST
+Dialogue: 1,0:00:47.44,0:00:48.74,TagRed,,0,0,0,,{\fad(200,300)}THE COST
 Dialogue: 1,0:00:47.44,0:00:48.74,CardRed,,0,0,0,,{\fad(200,300)}A FORTUNE
 Dialogue: 1,0:00:47.44,0:00:48.74,Sub,,0,0,0,,{\fad(200,300)}the price of a statement
 Dialogue: 1,0:00:51.68,0:00:54.88,Tag,,0,0,0,,{\fad(200,300)}THE BUILD
