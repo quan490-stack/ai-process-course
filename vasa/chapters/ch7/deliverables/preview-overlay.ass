@@ -9,31 +9,32 @@ Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour,
 Style: Cap,Inter,18,&H00FFFFFF,&H000000FF,&H99000000,&H66000000,0,0,0,0,100,100,0,0,3,2,0,2,32,32,41,1
 Style: Card,Inter Display,41,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,1,0,1,2,1,7,32,32,32,1
 Style: CardRed,Inter Display,41,&H0B0BFF&,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,1,0,1,2,1,7,32,32,32,1
-Style: Tag,Inter,14,&H0B0BFF&,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,4,0,1,1,0,7,32,32,19,1
+Style: Tag,Inter,14,&H00AAAAAA,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,4,0,1,1,0,7,32,32,19,1
+Style: TagRed,Inter,14,&H0B0BFF&,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,4,0,1,1,0,7,32,32,19,1
 Style: Sub,Inter,20,&H00DDDDDD,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,0,7,32,32,82,1
 Style: Title,Inter Display,32,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,6,0,1,2,0,5,32,32,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Dialogue: 2,0:00:00.15,0:00:02.30,Title,,0,0,0,,{\fad(300,500)}7 | LOST, THEN FOUND
-Dialogue: 0,0:00:00.00,0:00:02.03,Cap,,0,0,0,,The guns came first.
-Dialogue: 0,0:00:01.92,0:00:04.99,Cap,,0,0,0,,In the 1660s, divers working from a
-Dialogue: 0,0:00:04.76,0:00:07.23,Cap,,0,0,0,,diving bell brought up most of them.
-Dialogue: 0,0:00:06.96,0:00:09.71,Cap,,0,0,0,,The hull itself was left behind, and
-Dialogue: 0,0:00:09.52,0:00:11.15,Cap,,0,0,0,,slowly forgotten.
-Dialogue: 0,0:00:10.92,0:00:13.15,Cap,,0,0,0,,For centuries it lay in the mud
-Dialogue: 0,0:00:12.84,0:00:14.83,Cap,,0,0,0,,of Stockholm's harbour.
-Dialogue: 0,0:00:14.72,0:00:17.39,Cap,,0,0,0,,Until one man began to look.
-Dialogue: 0,0:00:17.16,0:00:20.67,Cap,,0,0,0,,Anders Franzén searched the seabed for years,
-Dialogue: 0,0:00:20.44,0:00:23.07,Cap,,0,0,0,,dragging a grapnel, and dropping a corer
-Dialogue: 0,0:00:22.76,0:00:24.59,Cap,,0,0,0,,of his own design.
-Dialogue: 0,0:00:24.32,0:00:27.07,Cap,,0,0,0,,In 1956, the plugs of wood it
-Dialogue: 0,0:00:26.76,0:00:28.91,Cap,,0,0,0,,brought up were confirmed to come from
-Dialogue: 0,0:00:28.64,0:00:29.71,Cap,,0,0,0,,a ship.
-Dialogue: 0,0:00:29.48,0:00:31.39,Cap,,0,0,0,,A ship that had been down there
-Dialogue: 0,0:00:31.20,0:00:33.39,Cap,,0,0,0,,since 1628.
-Dialogue: 0,0:00:33.12,0:00:36.51,Cap,,0,0,0,,And on the twenty-fourth of April, 1961,
-Dialogue: 0,0:00:36.24,0:00:39.31,Cap,,0,0,0,,the hull was lifted, slowly, back into
+Dialogue: 0,0:00:00.00,0:00:01.90,Cap,,0,0,0,,The guns came first.
+Dialogue: 0,0:00:01.92,0:00:04.74,Cap,,0,0,0,,In the 1660s, divers working from a
+Dialogue: 0,0:00:04.76,0:00:06.94,Cap,,0,0,0,,diving bell brought up most of them.
+Dialogue: 0,0:00:06.96,0:00:09.50,Cap,,0,0,0,,The hull itself was left behind, and
+Dialogue: 0,0:00:09.52,0:00:10.90,Cap,,0,0,0,,slowly forgotten.
+Dialogue: 0,0:00:10.92,0:00:12.82,Cap,,0,0,0,,For centuries it lay in the mud
+Dialogue: 0,0:00:12.84,0:00:14.70,Cap,,0,0,0,,of Stockholm's harbour.
+Dialogue: 0,0:00:14.72,0:00:17.14,Cap,,0,0,0,,Until one man began to look.
+Dialogue: 0,0:00:17.16,0:00:20.42,Cap,,0,0,0,,Anders Franzén searched the seabed for years,
+Dialogue: 0,0:00:20.44,0:00:22.74,Cap,,0,0,0,,dragging a grapnel, and dropping a corer
+Dialogue: 0,0:00:22.76,0:00:24.30,Cap,,0,0,0,,of his own design.
+Dialogue: 0,0:00:24.32,0:00:26.74,Cap,,0,0,0,,In 1956, the plugs of wood it
+Dialogue: 0,0:00:26.76,0:00:28.62,Cap,,0,0,0,,brought up were confirmed to come from
+Dialogue: 0,0:00:28.64,0:00:29.46,Cap,,0,0,0,,a ship.
+Dialogue: 0,0:00:29.48,0:00:31.18,Cap,,0,0,0,,A ship that had been down there
+Dialogue: 0,0:00:31.20,0:00:33.10,Cap,,0,0,0,,since 1628.
+Dialogue: 0,0:00:33.12,0:00:36.22,Cap,,0,0,0,,And on the twenty-fourth of April, 1961,
+Dialogue: 0,0:00:36.24,0:00:39.02,Cap,,0,0,0,,the hull was lifted, slowly, back into
 Dialogue: 0,0:00:39.04,0:00:41.71,Cap,,0,0,0,,the light, as thousands watched.
 Dialogue: 1,0:00:02.16,0:00:05.76,Tag,,0,0,0,,{\fad(200,300)}THE GUNS
 Dialogue: 1,0:00:02.16,0:00:05.76,Card,,0,0,0,,{\fad(200,300)}RAISED BY DIVERS
@@ -44,7 +45,7 @@ Dialogue: 1,0:00:09.96,0:00:13.56,Sub,,0,0,0,,{\fad(200,300)}for centuries, in t
 Dialogue: 1,0:00:17.52,0:00:20.92,Tag,,0,0,0,,{\fad(200,300)}THE SEARCH
 Dialogue: 1,0:00:17.52,0:00:20.92,Card,,0,0,0,,{\fad(200,300)}ANDERS FRANZÉN
 Dialogue: 1,0:00:17.52,0:00:20.92,Sub,,0,0,0,,{\fad(200,300)}searches the harbour for years
-Dialogue: 1,0:00:24.44,0:00:28.24,Tag,,0,0,0,,{\fad(200,300)}THE PROOF
+Dialogue: 1,0:00:24.44,0:00:28.24,TagRed,,0,0,0,,{\fad(200,300)}THE PROOF
 Dialogue: 1,0:00:24.44,0:00:28.24,CardRed,,0,0,0,,{\fad(200,300)}FOUND: 1956
 Dialogue: 1,0:00:24.44,0:00:28.24,Sub,,0,0,0,,{\fad(200,300)}his wood plugs come from a ship
 Dialogue: 1,0:00:34.80,0:00:38.80,Tag,,0,0,0,,{\fad(200,300)}THE LIFT
