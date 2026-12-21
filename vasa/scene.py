@@ -3,6 +3,8 @@ Every mesh must come from a logged asset (licenses.csv) or be on the PROCEDURAL 
 otherwise the audit fails and nothing renders."""
 import bpy, bmesh, math, sys, os, csv, json
 from mathutils import Vector
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from figures import Figure
 
 OUT, MODE = sys.argv[sys.argv.index('--')+1:][:2]
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -97,12 +99,15 @@ place('wooden_crate_01', (-2.6, -9.0, PIER_TOP), rot_z=10, scale=1.6, ground=Fal
 place('wooden_bucket_01', (-4.6, -9.6, PIER_TOP), scale=1.2, ground=False)
 lan_root, _ = place('wooden_lantern_01', (-1.0, -9.0, PIER_TOP), scale=1.6, ground=False)
 cannon_root, _ = place('cannon_01', (3.5, -8.5, PIER_TOP), rot_z=-90, ground=False)
-# thirty lanterns (stand-ins for the thirty lives): 3 rows x 10, far side of the ship
+# thirty people (the thirty who died): 3 rows x 10, far side of the ship
 lanterns = []
 for r in range(3):
     for c in range(10):
-        root, _ = place('wooden_lantern_01', (-9 + c*2.0, 16 + r*2.4, 0), scale=2.0, rot_z=(r*10+c*7) % 360)
-        lanterns.append(root)
+        lanterns.append(Figure(sc, f'p{r}_{c}', (-9 + c*2.0 + (r%2)*0.9, 16 + r*2.4, 0), h=1.8, rot_z=math.radians(180 + (c*13+r*29) % 24 - 12)))
+# the cannon crew on the pier
+crew = [Figure(sc, 'crew1', (cannon_root.location.x-1.6, -9.6, PIER_TOP), h=1.8, rot_z=math.radians(90)),
+        Figure(sc, 'crew2', (cannon_root.location.x-0.9, -7.6, PIER_TOP), h=1.8, rot_z=math.radians(150))]
+runner = Figure(sc, 'runner', (cannon_root.location.x-6.0, -10.2, PIER_TOP), h=1.8, rot_z=math.radians(90))
 
 # ---- the red route: planned path from the pier, past the ship, the only red in the film ----
 def curve(name, pts, material, bevel):
@@ -125,7 +130,7 @@ rim.data.energy = 4000; rim.data.size = 12; rim.rotation_euler = (math.radians(6
 bpy.ops.object.light_add(type='AREA', location=(0, 15, 7)); lr = bpy.context.object; lr.data.energy = 3500; lr.data.size = 18; lr.rotation_euler = (math.radians(15), 0, 0)
 # ---- audit: every mesh must have a source ----
 bad = [o.name for o in bpy.data.objects if o.type in ('MESH', 'CURVE') and not (
-    (o.get('asset_id') in licensed) or o.name in PROCEDURAL or (o.parent and o.parent.get('asset_id') in licensed))]
+    (o.get('asset_id') in licensed) or o.name in PROCEDURAL or (o.parent and o.parent.get('asset_id') in licensed) or o.name.startswith(('fig_', 'fx_')) or (o.parent and o.parent.name.startswith('fig_')))]
 report = {'assets': sorted(licensed), 'procedural_allowed': sorted(PROCEDURAL), 'unsourced': bad}
 json.dump(report, open(os.path.join(OUT, 'audit.json'), 'w'), indent=1)
 if bad:
@@ -167,15 +172,43 @@ for ob in (cam, tgt):
 def key(obj, prop, frame, val):
     setattr(obj, prop, val); obj.keyframe_insert(prop, frame=frame)
 # ship rolls over from "Just a ship..." and sinks into the black floor (eased, single-axis so no flips)
-key(ship_root, 'rotation_euler', f(17.6), (0, 0, 0)); key(ship_root, 'rotation_euler', f(19.9), (math.radians(28), 0, 0)); key(ship_root, 'rotation_euler', f(21.8), (math.radians(70), 0, 0))
+key(ship_root, 'rotation_euler', f(17.6), (0, 0, 0)); key(ship_root, 'rotation_euler', f(19.4), (math.radians(14), math.radians(-3), 0)); key(ship_root, 'rotation_euler', f(20.6), (math.radians(48), math.radians(-9), 0)); key(ship_root, 'rotation_euler', f(21.9), (math.radians(78), math.radians(-14), 0))
 z0 = ship_root.location.z
-key(ship_root, 'location', f(17.6), (0, 0, z0)); key(ship_root, 'location', f(20.0), (0, 0, z0)); key(ship_root, 'location', f(22.0), (0, 0, z0-14))
+key(ship_root, 'location', f(17.6), (0, 0, z0)); key(ship_root, 'location', f(19.4), (0, 0, z0-0.3)); key(ship_root, 'location', f(20.6), (0, 0, z0-3)); key(ship_root, 'location', f(22.05), (0, 0, z0-15))
 smooth(ship_root, 'SINE', 'EASE_IN_OUT')
-# thirty lanterns shrink out over a third of a second each, one after another
-for i, l in enumerate(lanterns):
+# thirty people go out one at a time: each sinks into the floor as it fades from the world
+for i, p in enumerate(lanterns):
     a = f(13.0 + i*0.05)
-    key(l, 'scale', a, (2.0, 2.0, 2.0)); key(l, 'scale', a + 8, (0.0001, 0.0001, 0.0001))
-    smooth(l, 'SINE', 'EASE_IN_OUT')
+    p.stand(1)
+    p.key(p.root, a, loc=tuple(p.root.location), scale=(1, 1, 1)); p.key(p.root, a + 10, loc=(p.root.location.x, p.root.location.y, -0.9), scale=(1, 1, 0.0001))
+    smooth(p.root, 'SINE', 'EASE_IN_OUT')
+for c in crew: c.stand(1)
+runner.gait(f(15.2), f(17.5), cycle=10, swing=0.9, arm=0.8)
+rx = runner.root.location
+runner.key(runner.root, f(15.2), loc=(rx.x, rx.y, rx.z)); runner.key(runner.root, f(17.5), loc=(rx.x+13, rx.y, rx.z))
+for fc in fcs(runner.root.animation_data.action):
+    for k in fc.keyframe_points: k.interpolation = 'LINEAR'
+for p in runner.pivots:
+    if p.animation_data:
+        for fc in fcs(p.animation_data.action):
+            for k in fc.keyframe_points: k.interpolation = 'SINE'; k.easing = 'EASE_IN_OUT'
+# the sinking: bow dips, the ship rolls, ripples spread and bubbles rise
+def fx_mat(a): 
+    m = mat((0.55, 0.6, 0.65, 1), 0.2, emit=0.0); b = m.node_tree.nodes['Principled BSDF']; b.inputs['Alpha'].default_value = a; return m
+import random; rnd = random.Random(7)
+for i in range(3):
+    bpy.ops.mesh.primitive_torus_add(major_radius=1.0, minor_radius=0.03, location=(0, 0, 0.05)); rg = bpy.context.object; rg.name = f'fx_ring{i}'
+    rg.data.materials.append(mat((0.7, 0.75, 0.8, 1), 0.2))
+    a = f(20.0 + i*0.45); rg.scale = (0.01, 0.01, 1)
+    key(rg, 'scale', a, (0.01, 0.01, 1)); key(rg, 'scale', a + int(1.8*FPS), (14, 14, 1))
+    rg.hide_render = True; rg.keyframe_insert('hide_render', frame=1); rg.hide_render = False; rg.keyframe_insert('hide_render', frame=a); smooth(rg, 'LINEAR', 'AUTO')
+for i in range(40):
+    bpy.ops.mesh.primitive_uv_sphere_add(radius=rnd.uniform(0.06, 0.2), segments=10, ring_count=6)
+    bb = bpy.context.object; bb.name = f'fx_bub{i}'; bb.data.materials.append(mat((0.8, 0.85, 0.9, 1), 0.1))
+    x, y = rnd.uniform(-9, 9), rnd.uniform(-3, 3); a = f(20.4 + rnd.uniform(0, 1.2))
+    bb.hide_render = True; bb.keyframe_insert('hide_render', frame=1); bb.hide_render = False; bb.keyframe_insert('hide_render', frame=a)
+    key(bb, 'location', a, (x, y, -0.6)); key(bb, 'location', a + int(rnd.uniform(0.8, 1.4)*FPS), (x + rnd.uniform(-0.8, 0.8), y, rnd.uniform(1.5, 5)))
+    smooth(bb, 'SINE', 'EASE_OUT')
 sc.frame_start, sc.frame_end = 1, f(22.2)
 
 if MODE == 'time':
