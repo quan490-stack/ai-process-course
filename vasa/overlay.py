@@ -38,7 +38,8 @@ Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour,
 Style: Cap,Inter,{cap_sz},&H00FFFFFF,&H000000FF,&H99000000,&H66000000,0,0,0,0,100,100,0,0,3,{max(2,H//150)},0,2,{mx},{mx},{int(H*0.115)},1
 Style: Card,Inter Display,{card_sz},&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,1,0,1,{max(2,H//200)},{max(1,H//250)},7,{mx},{mx},{int(H*0.09)},1
 Style: CardRed,Inter Display,{card_sz},{RED},&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,1,0,1,{max(2,H//200)},{max(1,H//250)},7,{mx},{mx},{int(H*0.09)},1
-Style: Tag,Inter,{tag_sz},{RED},&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,4,0,1,{max(1,H//300)},0,7,{mx},{mx},{int(H*0.055)},1
+Style: Tag,Inter,{tag_sz},&H00AAAAAA,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,4,0,1,{max(1,H//300)},0,7,{mx},{mx},{int(H*0.055)},1
+Style: TagRed,Inter,{tag_sz},{RED},&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,4,0,1,{max(1,H//300)},0,7,{mx},{mx},{int(H*0.055)},1
 Style: Sub,Inter,{sub_sz},&H00DDDDDD,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,{max(1,H//300)},0,7,{mx},{mx},{int(H*0.23)},1
 Style: Title,Inter Display,{int(H*0.09)},&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,6,0,1,{max(2,H//200)},0,5,{mx},{mx},0,1
 
@@ -56,8 +57,9 @@ if not a.no_captions:   # word-timed captions: chunks of up to 7 words, breaking
         gap = (words[i+1]['start'] - w['end']) if i+1 < len(words) else 9
         if len(chunk) >= 7 or re.search(r'[.!?]$', w['text']) or gap > 0.45: chunks.append(chunk); chunk = []
     if chunk: chunks.append(chunk)
-    for c in chunks:
+    for k, c in enumerate(chunks):
         s, e = c[0]['start'], c[-1]['end'] + 0.35
+        if k+1 < len(chunks): e = min(e, chunks[k+1][0]['start'] - 0.02)   # never stack two caption lines
         ev.append(f'Dialogue: 0,{ts(s)},{ts(e)},Cap,,0,0,0,,{esc(" ".join(w["text"] for w in c))}')
 # key-fact cards
 norm = lambda t: re.sub(r'[^a-z0-9]', '', t.lower())
@@ -68,7 +70,7 @@ for b in cfg['beats']:
     pos = hit + 1
     s = words[hit]['start']; e = min(s + b.get('dur', 2.8), DUR)
     st = 'CardRed' if b.get('accent') else 'Card'
-    if b.get('tag'): ev.append(f'Dialogue: 1,{ts(s)},{ts(e)},Tag,,0,0,0,,{fade(200,300)}{esc(b["tag"])}')
+    if b.get('tag'): ev.append(f'Dialogue: 1,{ts(s)},{ts(e)},{"TagRed" if b.get("accent") else "Tag"},,0,0,0,,{fade(200,300)}{esc(b["tag"])}')
     ev.append(f'Dialogue: 1,{ts(s)},{ts(e)},{st},,0,0,0,,{fade(200,300)}{esc(b["text"])}')
     if b.get('sub'): ev.append(f'Dialogue: 1,{ts(s)},{ts(e)},Sub,,0,0,0,,{fade(200,300)}{esc(b["sub"])}')
 ass = os.path.splitext(a.dst)[0] + '.ass'
