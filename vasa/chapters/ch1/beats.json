@@ -1,0 +1,10 @@
+{"title": "1 | THE KING'S SHIP",
+ "beats": [
+  {"at": "Sweden", "tag": "SWEDEN, THE 1620s", "text": "A SMALL KINGDOM", "sub": "with a very large ambition", "dur": 3.4},
+  {"at": "war", "tag": "THE KING", "text": "GUSTAVUS ADOLPHUS", "sub": "at war across the Baltic Sea", "dur": 3.6},
+  {"at": "navy", "tag": "THE NEED", "text": "A NAVY", "sub": "and a statement", "dur": 3.6},
+  {"at": "flagship", "tag": "THE FLAGSHIP", "text": "A ROYAL FLAGSHIP", "sub": "meant to be the Baltic's most powerful warship", "dur": 5.0},
+  {"at": "Oak", "tag": "THE BUILD", "text": "OAK AND A LION", "sub": "the Lion of the North, the king's emblem", "dur": 4.2},
+  {"at": "fortune", "tag": "THE COST", "text": "A FORTUNE", "sub": "the price of a statement", "accent": true, "dur": 1.3},
+  {"at": "twenty-eight", "tag": "THE BUILD", "text": "1626 TO 1628", "sub": "two years of work", "dur": 3.2}
+ ]}
