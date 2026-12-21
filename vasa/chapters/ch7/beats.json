@@ -1,0 +1,8 @@
+{"title": "7 | LOST, THEN FOUND",
+ "beats": [
+  {"at": "1660s", "tag": "THE GUNS", "text": "RAISED BY DIVERS", "sub": "in the 1660s, with a diving bell", "dur": 3.6},
+  {"at": "forgotten", "tag": "THE HULL", "text": "FORGOTTEN", "sub": "for centuries, in the harbour mud", "dur": 3.6},
+  {"at": "Franzén", "tag": "THE SEARCH", "text": "ANDERS FRANZÉN", "sub": "searches the harbour for years", "dur": 3.4},
+  {"at": "1956", "tag": "THE PROOF", "text": "FOUND: 1956", "sub": "his wood plugs come from a ship", "accent": true, "dur": 3.8},
+  {"at": "1961", "tag": "THE LIFT", "text": "RAISED 24 APRIL 1961", "sub": "thousands watch", "dur": 4.0}
+ ]}
